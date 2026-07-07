@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<title>Formularauswertung</title>
+	<link rel="stylesheet" href="../css/style.min.css">
+	<script src="js/kontaktformular.js" defer></script>
+</head>
+
+<body>
+	<div class="wrapper">
+		<h3>Anmeldeformular</h3>
+		<form id="anmeldeform" novalidate>
+
+			<div>
+				<label>
+					<input type="radio" name="anrede" value="Frau" checked>
+					Frau
+				</label>
+				<label>
+					<input type="radio" name="anrede" value="Herr">
+					Herr
+				</label>
+			</div>
+			<div>
+				<label for="nachname">Nachname:</label>
+				<input type="text" id="nachname" name="nachname" size="50" maxlength="70" required>
+			</div>
+			<div>
+				<label for="vorname">Vorname:</label>
+				<input type="text" id="vorname" name="vorname" size="50" maxlength="70">
+			</div>
+			<div>
+				<label for="telefon">Telefonnummer:</label>
+				<input type="tel" id="telefon" name="telefon" size="15" maxlength="15" required>
+			</div>
+			<div>
+				<label for="anschrift">Anschrift:</label>
+				<input type="text" id="anschrift" name="anschrift" size="50" maxlength="70" required>
+			</div>
+			<div>
+				<label for="plz">Postleitzahl:</label>
+				<input type="text" id="plz" name="plz" size="5" required>
+			</div>
+			<div>
+				<label for="ort">Ort:</label>
+				<input type="text" id="ort" name="ort" size="50" maxlength="70" required>
+			</div>
+			<div>
+				<label for="email">E-Mail-Adresse:</label>
+				<input type="email" id="email" name="mail" size="50" maxlength="50" required>
+			</div>
+			<div>
+				<input type="submit" value="Anmelden">
+				<input type="reset" value="Zurücksetzen">
+			</div>
+		</form>
+		<div id="status"></div>
+	</div>
+</body>
+
+</html>

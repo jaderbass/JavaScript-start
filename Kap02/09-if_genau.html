@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <title>Wert und Typ prüfen</title>
+</head>
+
+<body>
+  <script>
+    const a = 4711;
+    const b = "4711";
+    const c = 4711;
+    const d = true;
+
+    console.log("a: " + a + ", " + typeof a);
+    console.log("b: " + b + ", " + typeof b);
+    console.log("c: " + c + ", " + typeof c);
+    console.log("d: " + d + ", " + typeof d);
+
+    if (a == b)
+      console.info("a == b");
+    if (a === c)
+      console.info("a === c");
+
+    if (a === b)
+      console.info("a === b");
+    else
+      console.info("Nicht a === b");
+  </script>
+</body>
+
+</html>

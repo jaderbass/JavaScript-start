@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link type="text/css" rel="stylesheet" href="../css/style.min.css">
+  <title>Objekt Number</title>
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Objekt <code>Number</code></h1>
+    <h3>Ausgabe der Eigenschaften und Methoden</h3>
+    <p>
+      <script>
+        document.write("<br><code>Number.MAX_VALUE:</code> " , Number.MAX_VALUE);
+        document.write("<br><code>Number.MIN_VALUE:</code> " , Number.MIN_VALUE);
+        document.write("<br><code>Number.NaN:</code> " , Number.NaN);
+        document.write("<br><code>Number.NEGATIVE_INFINITY:</code> " , Number.NEGATIVE_INFINITY);
+        document.write("<br><code>Number.POSITIVE_INFINITY:</code> " , Number.POSITIVE_INFINITY);
+        let num=77.1234;
+        document.write("<hr>Wert von Variable <code>num:</code> ", num);
+        document.write("<br><br><code>num.toExponential()</code> = " + num.toExponential());
+        document.write("<br><code>num.toExponential(4)</code> = " + num.toExponential(4));
+        document.write("<br><code>num.toExponential(2)</code> = " + num.toExponential(2));
+        document.write("<br><code>77.1234 .toExponential()</code> = " + 77.1234 .toExponential())
+        document.write("<br><code>77 .toExponential()</code> = " + 77 .toExponential());
+        num=10.98765;
+        document.write("<hr>Wert von Variable <code>num:</code> ", num);
+        document.write("<br><br><code>num.toFixed()</code> = " + num.toFixed());
+        document.write("<br><code>num.toFixed(4)</code> = " + num.toFixed(4));
+        document.write("<br><code>10.1234 .toFixed(2)</code> = " + 10.98765 .toFixed(2));
+        num=1250.5;
+        document.write("<hr>Wert von Variable <code>num:</code> ", num);
+        document.write("<br><br><code>num.toPrecision()</code> = " + num.toPrecision());
+        document.write("<br><code>num.toPrecision(3)</code> = " + num.toPrecision(3));
+        document.write("<br><code>num.toPrecision(2)</code> = " + num.toPrecision(2));
+        document.write("<br><code>num.toPrecision(1)</code> = " + num.toPrecision(1));
+        document.write("<br><code>1250 .toPrecision(2)</code> = " + 1250 .toPrecision(2));
+        document.write("<br><code>1250 .toPrecision(5)</code> = " + 1250 .toPrecision(5));
+      </script>
+    </p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <title>Ausnahmebehandlung</title>
+  <link rel="stylesheet" href="../css/style.min.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <h1>Ausnahmebehandlung mit <code>try catch</code></h1>
+    <p>
+      <script>
+        const Y = 42;
+        let x = 2;
+
+        try {
+          document.write(x + "<br>");
+          document.write(Y + "<br>");
+        } catch( e ) {
+          console.log(e);
+          document.write("Uups. Es ist etwas passiert!!!");
+        } finally {
+          document.write("<br>Dies wird auf jeden Fall ausgegeben.");
+        }
+
+      </script>
+    </p>
+  </div>
+</body>
+
+</html>

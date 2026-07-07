@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fehlerbehandlung</title>
+  <link rel="stylesheet" href="../css/style.min.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <h1>Fehlerbehandlung</h1>
+    <div id="ausgabe"></div>
+    <div id="err" style="color: #a00"></div>
+    <script src="js/functions.js"></script>
+    <script>
+      "use strict";
+      function fehlerbehandlung(fehler, datei, zeile, spalte, fehlerobjekt) {
+        document.getElementById("err").innerHTML = "<p><b>Fehler: </b>" + fehler
+          + "<br>Datei: " + datei
+          + "<br>Zeile: " + zeile
+          + "<br>Spalte: " + spalte
+          + "<br>Objekt: " + fehlerobjekt + "</p>";
+
+        console.log(fehlerobjekt);
+
+      }
+
+      // ! onerror funktioniert unter Umständen nicht bei allen in der Praxis eingestzten Browsern
+      // onerror = fehlerbehandlung;
+
+
+      // ! empfohlen: über den Event-Listener eine Funktion aufrufen
+      window.addEventListener("error", errorHandler);
+
+      const Y = 42;
+      document.getElementById("ausgabe").innerHTML = x + " + " + Y;
+    </script>
+  </div>
+</body>
+
+</html>

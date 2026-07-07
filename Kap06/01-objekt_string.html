@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>Objekt String</title>
+  <link type="text/css" rel="stylesheet" href="../css/style.min.css">
+</head>
+
+<body>
+  <h2>Zeichenketten-Verarbeitung</h2>
+  <script>
+
+    let zitat1 = "Sein oder nicht sein,";
+    let zitat2 = " das ist hier die Frage.";
+    let zahl = "5";
+
+    document.write("zitat1 = " + zitat1 + "<br>"
+      + "zitat2 = " + zitat2 + "<br>"
+      + "zahl   = " + zahl + "<br>"
+      + "<code>zitat1.length</code>           = " + zitat1.length + " Zeichen<br>"
+      + "<code>zitat1.charAt(6)</code>        = " + zitat1.charAt(6) + "<br>"
+      + "<code>zitat1.charCodeAt(6)</code>    = " + zitat1.charCodeAt(6) + "<br>"
+      + "<code>zitat1.concat(zitat2)</code>   = " + zitat1.concat(zitat2) + "<br>"
+      + "<code>zitat1.indexOf('e')</code>     = " + zitat1.indexOf("e") + ". Stelle<br>"
+      + "<code>zitat1.lastIndexOf('e')</code> = " + zitat1.lastIndexOf("e") + ". Stelle<br>"
+      + "<code>zitat1.slice(5, 9)</code>      = " + zitat1.slice(5, 9) + "<br>"
+      + "<code>zitat1.split(' ')</code>       = " + zitat1.split(" ") + "<br>"
+      + "<code>zitat1.substr(5, 4)</code>     = " + zitat1.substr(5, 4) + "<br>"
+      + "<code>zitat1.substring(5, 9)</code>  = " + zitat1.substring(5, 9) + "<br>"
+      + "<code>zitat1.toLowerCase()</code>    = " + zitat1.toLowerCase() + "<br>"
+      + "<code>zitat1.toUpperCase()</code>    = " + zitat1.toUpperCase() + "<br>"
+      + "<code>zahl.padStart(2, '0')</code>   = " + zahl.padStart(2, '0') + "<br>"
+      + "<code>zahl.slice(-2)</code>          = 0" + zahl.slice(-2));
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assoziative Arrays</title>
+</head>
+
+<body>
+  <script>
+    /**
+     * ! Wichtig: In JavaScript sind 'assoziative Arrays' meist Objekte
+     * 
+     * ? In vielen Sprachen meint man mit „assoziativem Array“ Key-Value-Strukturen. In JavaScript nutzt man dafür Objekte (oder Map). Ein echtes Array mit String-Keys ist zwar möglich, aber unüblich und führt oft zu Verwirrung.
+     */
+    console.info("\n***** Objekt als Key-Value (\"assoziativ\") *****");
+
+
+    /** 
+     * * Keys dynamisch setzen & prüfen
+     * 
+     * Bracket-Notation brauchst Du, wenn der Key in einer Variable steckt oder Sonderzeichen enthält.
+    */
+    // console.info("\n***** Dynamische Keys & prüfen *****");
+
+    
+    /**
+     * https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty:
+     * 
+     * Die hasOwnProperty()-Methode gibt true zurück, wenn die angegebene Eigenschaft eine direkte Eigenschaft des Objekts ist — selbst wenn der Wert null oder undefined ist. Die Methode gibt false zurück, wenn die Eigenschaft vererbt wurde oder überhaupt nicht deklariert wurde. Im Gegensatz zum in Operator prüft diese Methode nicht die angegebene Eigenschaft in der Prototypen-Kette des Objekts.
+     *
+     * Die Methode kann auf den meisten JavaScript-Objekten aufgerufen werden, da die meisten Objekte von Object abstammen und daher dessen Methoden erben. Zum Beispiel ist Array ein Object, sodass Sie die hasOwnProperty()-Methode verwenden können, um zu prüfen, ob ein Index existiert:
+    */
+
+    
+
+    /** 
+     * * Iterieren über Objekt
+     * 
+     * Bei Objekten iterierst Du typischerweise über Object.keys oder Object.entries.
+    */
+    // console.info("\n***** Iterieren über Objekt *****");
+
+    const stats = { wins: 12, losses: 3, draws: 1 };
+
+    
+
+    /** 
+     * * Map als Alternative (besser für viele dynamische Keys)
+     * 
+     * Map ist oft sauberer, wenn Du viele dynamische Keys hast, Key-Typen gemischt sind, oder Einfügereihenfolge garantiert wichtig ist.
+    */
+    // console.info("\n***** Map als Alternative *****");
+
+    
+  </script>
+</body>
+
+</html>

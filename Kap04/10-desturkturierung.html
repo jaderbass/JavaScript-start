@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destrukturierung</title>
+</head>
+
+<body>
+  <script>
+    "use strict";
+
+    /*
+      Destrukturierung (Destructuring)
+      ================================
+      - Werte aus Arrays oder Objekten direkt in Variablen ziehen
+      - Spart Code und erhöht Lesbarkeit
+    */
+
+    // ---------------------------
+    // 1. Array-Destrukturierung
+    // ---------------------------
+    console.log("\n***** 1. Array-Destrukturierung *****");
+
+    const rgb = [255, 128, 64];
+
+    // klassisch
+    
+
+    /* mit Destrukturierung */
+    
+    
+
+    // Mit Überspringen von Werten
+    const user = ["Anna", "Müller", 32];
+
+    
+
+    // Mit Default-Werten
+    const coords = [10];
+
+    
+
+    // ---------------------------
+    // 2. Objekt-Destrukturierung
+    // ---------------------------
+    // console.log("\n***** 2. Objekt-Destrukturierung *****");
+
+
+    // klassisch
+
+    // Destrukturiert
+    const { title: name, price: cost } = product;
+
+  
+
+    // Mit Default-Wert
+  
+    
+
+    // ---------------------------
+    // 3. Destrukturierung in Funktionsparametern
+    // ---------------------------
+    // console.log("\n***** 3. Destrukturierung in Funktionsparametern *****");
+
+
+
+    // ---------------------------
+    // 4. Kombination: Array + Objekt
+    // ---------------------------
+    // console.log("\n***** 4. Kombination: Array + Objekt *****");
+
+    // Nur den ersten User ziehen
+    
+
+
+
+    // ---------------------------
+    // 5. Typischer Praxisfall: Rückgabewerte
+    // ---------------------------
+    // console.log("\n***** 5. Typischer Praxisfall: Rückgabewerte *****");
+
+   
+    
+
+    // ---------------------------
+    // Merksätze
+    // ---------------------------
+    // • Array: Reihenfolge ist entscheidend
+    // • Objekt: Name der Eigenschaft ist entscheidend
+    // • Default-Werte verhindern undefined
+    // • Besonders nützlich bei Funktionsparametern
+
+
+  </script>
+  <!-- 
+    ! Übungen
+    ? Kap04
+    ? Übungsaufgaben 1.7 u_function, 1.8 u_destrukturierung
+   -->
+</body>
+
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Lokale und globale Variablen</title>
+</head>
+<body>
+  <script>
+
+    "use strict";
+
+    /*
+      Globale vs. lokale Variablen
+      ===========================
+    */
+
+    // ---------------------------
+    // 1. Globale Variable
+    // ---------------------------
+    
+    // Wird im Top-Level Scope definiert
+    console.info("\n***** Globale Variable *****");
+    
+    
+    
+
+    // ---------------------------
+    // 2. Lokale Variable (Function Scope)
+    // ---------------------------
+
+    // console.info("\n***** Lokale Variable *****");
+
+
+
+    // ---------------------------
+    // 3. Gleicher Name, anderer Scope
+    // ---------------------------
+
+    // console.info("\n***** Gleicher Name, anderer Scopen *****");
+
+    
+    
+
+    // ---------------------------
+    // 4. Block Scope mit let / const
+    // ---------------------------
+
+    // console.info("\n***** Block Scope mit let / const *****");
+
+    
+    
+
+    // ---------------------------
+    // 5. Typischer Fehler: ungewollte globale Variable
+    // ---------------------------
+
+    // console.info("\n***** Typischer Fehler: ungewollte globale Variable *****");
+
+    
+    
+    // badExample();
+    // console.log("bad var:", leakedValue);
+    
+
+    // ---------------------------
+    // 6. Besseres Muster: Rückgabewert statt global
+    // ---------------------------
+
+    // console.info("\n***** Besseres Muster: Rückgabewert statt global *****");
+
+    
+
+    // ---------------------------
+    // Merksätze
+    // ---------------------------
+    // • Globale Variablen gelten überall – sind aber fehleranfällig
+    // • Lokale Variablen leben nur in Funktion oder Block
+    // • Gleicher Name ≠ gleiche Variable (Scope!)
+    // • Immer let / const benutzen
+
+  </script>
+</body>
+</html>

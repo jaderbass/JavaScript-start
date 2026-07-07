@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<title>Event: onclick</title>
+	<link rel="stylesheet" href="../css/style.min.css">
+	<script type="text/javascript" src="js/volumen_rechner.js"></script>
+	<style>
+		input,
+		label {
+			display: inline-block;
+			margin: 1rem 0;
+		}
+	</style>
+</head>
+
+<body>
+	<div class="wrapper">
+		<h1>Volumenmaße berechnen</h1>
+		<form id="Volumen">
+			<input name="eingabewert" size="6" maxlength="20">
+			<select name="einheit">
+				<option value="cmm">mm&sup3;</option>
+				<option value="ccm">cm&sup3;</option>
+				<option value="cdm">dm&sup3;</option>
+				<option value="cm">m&sup3;</option>
+				<option value="l" selected>l (Liter)</option>
+				<option value="hl">hl (Hektoliter)</option>
+			</select>
+			<hr>
+			<input name="cmm" readonly>
+			mm&sup3;
+			<br>
+			<input type="text" name="ccm" readonly>
+			cm&sup3;
+			<br>
+			<input type="text" name="cdm" readonly>
+			dm&sup3;
+			<br>
+			<input type="text" name="cm" readonly>
+			m&sup3;
+			<br>
+			<input type="text" name="liter" readonly>
+			l (Liter)
+			<br>
+			<input type="text" name="hektoliter" readonly>
+			hl (Hektoliter)
+		</form>
+	</div>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+video {
+  width: 460px;
+}
+
+#playerControls {
+  margin: 50px 0;
+}
+
+#playerControls>div {
+  margin-bottom: 50px;
+}
+
+#playerControls>span {
+  position: relative;
+  font-size: 1rem;
+  margin-right: 10px;
+  background-color: #d08856;
+  padding: 10px;
+  line-height: 0;
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  color: #fff;
+}
+
+#playerControls>span::before {
+  position: absolute;
+  top: 15px;
+  right: 7px;
+}
+
+#playerControls>span:first-of-type:before {
+  right: 5px;
+}
+
+#playerControls>span:hover {
+  cursor: pointer;
+  color: #00a2ff;
+}

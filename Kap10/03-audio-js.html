@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<title>HTML5 Audio Player</title>
+	<link rel="stylesheet" href="css/simple-line-icons.css">
+	<link rel="stylesheet" href="../css/style.min.css">
+	<script src="js/audio.js" defer></script>
+</head>
+
+<body>
+	<div class="wrapper">
+		<div id="ausgabe"></div>
+		<audio id="myAudio">
+			<source src="audio/song.ogg" type="audio/ogg">
+			<source src="audio/song.mp3" type="audio/mpeg">
+			HTML5 audio wird nicht unterstützt
+		</audio>
+
+		<button id="play" class="icon-control-play"></button>
+		<button class="icon-control-rewind">
+			<small><code>-30Sek</code></small>
+		</button>
+		<button class="icon-control-rewind">
+			<small><code>-10Sek</code></small>
+		</button>
+		<button class="icon-control-forward">
+			<small><code>+10Sek</code></small>
+		</button>
+		<button class="icon-control-forward">
+			<small><code>+30Sek</code></small>
+		</button>
+		<button class="icon-control-start"></button>
+	</div>
+</body>
+
+</html>

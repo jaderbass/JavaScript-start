@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM - Tabelle erzeugen</title>
+  <link rel="stylesheet" href="../css/style.min.css">
+  <script>
+    function tabelleErzeugen() {
+      // 1. HTML-Element table erzeugen
+      
+
+      // 2. äußere Schleife für die Zeilen
+      
+        // 3. HTML-Element für die Zeile erzeugen
+        
+
+        // 4. innere Schleife für die Zellen (Spalten)
+        
+          // 5. Text-Knoten für den Zelleninhalt erzeugen
+          
+
+          // 6. HTML-Knoten für die Zelle erzeugen
+          
+
+          // 7. Text-Knoten in die HTML-Knoten einbetten
+          
+
+          // 8. HTML-Knoten der Zelle an den HTML-Knoten der Zeile anhängen
+          
+        
+
+        // 9. HTML-Knoten der Zeile an den HTML-Knoten der Tabelle anhängen
+        
+      
+
+      // 10. HTML-Knoten der Tabelle an den HTML-Knoten body anhängen
+      
+    }
+  </script>
+</head>
+
+<body>
+  <div class="wrapper">
+    <h1>DOM - Tabelle erzeugen</h1>
+    <button id="getTable">Tabelle erzeugen</button>
+  </div>
+
+  <script>
+    document.querySelector("#getTable").addEventListener("click", tabelleErzeugen);
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karte mit Open Street Map</title>
+  <link rel="stylesheet" href="../css/style.min.css">
+  <style>
+    main {
+      background: #F1F3F4;
+      border-color: #d5d5d5;
+    }
+
+    div {
+      border: none;
+    }
+
+    #map {
+      width: 600px;
+      height: 400px;
+      margin: 0;
+    }
+  </style>
+  
+  <!-- Wir nutzen die Bibliothek Leaflet https://leafletjs.com/ von Volodymyr Agafonkin. -->
+  <link rel="stylesheet" href="css/leaflet.css" />
+  <script src="js/leaflet.js"></script>
+</head>
+
+<body>
+  <div class="wrapper">
+    <h1>HTML5 - Geolocation<br>aktuellen Standort in einer OpenStreetmap-Karte ausgeben</h1>
+    <main>
+      <p id="ausgabe"></p>
+      <div id="map"></div>
+    </main>
+  </div>
+  <script>
+    let lat = 0;
+    let lon = 0;
+    navigator.geolocation.getCurrentPosition(function (position) {
+      console.log(position.coords.latitude, position.coords.longitude);
+      lat = position.coords.latitude;
+      lon = position.coords.longitude;
+      let map = L.map('map').setView([lat, lon], 13);
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+      }).addTo(map);
+      L.marker([lat, lon]).addTo(map)
+        .bindPopup('Nicht ganz genau IAD GmbH')
+        .openPopup();
+    }, function () {
+      document.querySelector("#ausgabe").innerHTML = "Deine Position konnte leider nicht ermittelt werden.";
+    });
+
+  </script>
+</body>
+
+</html>

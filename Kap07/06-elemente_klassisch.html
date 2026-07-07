@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <title>Zugriff auf klassische Attribute</title>
+  <link rel="stylesheet" href="../css/style.min.css">
+</head>
+
+<body>
+  <img id="b1">
+  <script>
+    let b1 = document.querySelector("#b1");
+
+    // Zugriff auf Attribute über Objektfelder
+    b1.src = "images/b1.jpg";
+    b1.alt = "Am Fluss";
+    b1.width = "200";
+
+    console.log(b1.id);
+    console.log(b1);
+  </script>
+</body>
+
+</html>

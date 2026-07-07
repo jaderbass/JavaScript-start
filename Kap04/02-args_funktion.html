@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>Funktion mit unbestimmter Anzahl an Parametern</title>
+</head>
+
+<body>
+
+  <script>
+
+    function test(par1, par2) {
+      console.log("Parameter 1 mit dem Wert: " + par1);
+      console.log("Parameter 2 mit dem Wert: " + par2);
+
+      for( let i = 2; i < arguments.length; i++ ) {
+        console.log("Zusätzliche Parameter " + (i - 1) + " mit dem Wert: " + arguments[i]);       
+      }
+      
+    }
+
+    test(10, 11, 12, 13, 14, 15, 16);
+
+  </script>
+</body>
+
+</html>

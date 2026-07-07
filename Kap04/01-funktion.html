@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>Funktionsaufrufe</title>
+  <link rel="stylesheet" href="../css/style.min.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <h1>Berechnen einer Kreisfläche</h1>
+    <p>nach der Formel:
+      <!--
+        MathML
+    
+        MathML ist die Markup-Spache für mathematische Formeln und Ausdrücke. MathML gibt es seit 1997, aber für die nächsten 15 Jahre unterstützte kein Browser das Markup für Formeln.
+       -->
+      <math>
+        <mi>A</mi>
+        <mo>=</mo>
+        <mfrac>
+          <mrow>
+            <mi>&pi;</mi>
+            <mo>*</mo>
+            <msup>
+              <mi>d</mi>
+              <mn>2</mn>
+            </msup>
+          </mrow>
+          <mrow>
+            <mn>4</mn>
+          </mrow>
+        </mfrac>
+      </math>
+    </p>
+    <p>d = 10</p>
+    <script>
+
+      // Funktionsdefinition
+      function flaeche(d) {
+        const pi = Math.PI;
+        let a = (pi / 4) * d ** 2;
+        return a;
+      }
+
+      let ergebnis = 0;
+      let durchmesser = parseFloat(prompt("Bitte Durchmesser angeben", 10));
+      ergebnis = flaeche(durchmesser);
+      console.log("d=", durchmesser, "m; A=", ergebnis, "m²");
+      document.write("d=", durchmesser, "m; A=", ergebnis, "m²");
+
+    </script>
+  </div>
+</body>
+
+</html>

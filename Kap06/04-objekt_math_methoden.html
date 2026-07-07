@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link type="text/css" rel="stylesheet" href="../css/style.min.css">
+  <title>Math-Objekt</title>
+</head>
+<body>
+  <div class="wrapper">
+    <h2>Mathematische Funktionen</h2>
+    <table summary="Übersicht der mathematischen Funktionen" id="zellen">
+      <tr>
+        <th scope="col">Methode</th>
+        <th scope="col">Bedeutung</th>
+        <th scope="col">Wertebereich</th>
+        <th scope="col">Beispiel</th>
+        <th scope="col">Ausgabe</th>
+      </tr>
+      <tr>
+        <th scope="row"><code>abs(Zahl)</code></td>
+        <td>Absolutwert</td>
+        <td>Reale Zahlen</td>
+        <td><code>Math.abs(-9)</code></td>
+        <td>
+          <script>
+              document.write(Math.abs(-9));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>acos(Zahl)</code></td>
+        <td>Arcuscosinus</td>
+        <td>[-1;1]</td>
+        <td><code>Math.acos(-1)</code></td>
+        <td>
+          <script>
+              document.write(Math.acos(-1));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>asin(Zahl)</code></td>
+        <td>Arcussinus</td>
+        <td>[-1;1]</td>
+        <td><code>Math.asin(0.5)</code></td>
+        <td>
+          <script>
+            document.write(Math.asin(0.5));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>atan(Zahl)</code></td>
+        <td>Arcustangens</td>
+        <td>[-1;1]</td>
+        <td><code>Math.atan(-0.5)</code></td>
+        <td>
+          <script>
+              document.write(Math.atan(-0.5));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>ceil(Zahl)</code></td>
+        <td>Aufrunden zur nächsten Ganzzahl</td>
+        <td>Reale Zahlen</td>
+        <td><code>Math.ceil(9.3)</code></td>
+        <td>
+          <script>
+              document.write(Math.ceil(9.3));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>cos(Zahl)</code></td>
+        <td>Cosinus</td>
+        <td>Reale Zahlen (Rad)</td>
+        <td><code>Math.cos(Math.PI)</code></td>
+        <td>
+          <script>
+              document.write(Math.cos(Math.PI));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>exp(Zahl)</code></td>
+        <td> Exponentialwert der Zahl auf Basis der Eulerschen Konstanten
+          E</td>
+        <td>Reale Zahlen</td>
+        <td><code>Math.exp(9.3)</code></td>
+        <td>
+          <script>
+              document.write(Math.exp(9.3));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>floor(Zahl)</code></td>
+        <td>Abrunden zur nächsten Ganzzahl</td>
+        <td>Reale Zahlen</td>
+        <td><code>Math.floor(3.9)</code></td>
+        <td>
+          <script>
+              document.write(Math.floor(3.9));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>log(Zahl)</code></td>
+        <td>Natürlicher Logarithmus</td>
+        <td>Reale Zahlen &gt; 0</td>
+        <td><code>Math.log(3.9)</code></td>
+        <td>
+          <script>
+              document.write(Math.log(3.9));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>max(Zahl1, Zahl2)</code></td>
+        <td>Rückgabe der größeren Zahl</td>
+        <td>Reale Zahlen</td>
+        <td><code>Math.max(9,3)</code></td>
+        <td>
+          <script>
+              document.write(Math.max(9,3));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>min(Zahl1, Zahl2)</code></td>
+        <td>Rückgabe der kleineren Zahl</td>
+        <td>Reale Zahlen</td>
+        <td><code>Math.min(9,3)</code></td>
+        <td>
+          <script>
+              document.write(Math.min(9,3));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>pow(Zahl1, Zahl2)</code></td>
+        <td>Exponentialfunktion &quot;Zahl1 hoch Zahl2&quot;</td>
+        <td>Reale Zahlen</td>
+        <td><code>Math.pow(9,3)</code></td>
+        <td>
+          <script>
+              document.write(Math.pow(9,3));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>random()</code></td>
+        <td>Zufallszahl zwischen 0 und 1</td>
+        <td>&nbsp;</td>
+        <td><code>Math.random()</code></td>
+        <td>
+          <script>
+              document.write(Math.random());
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>round(Zahl)</code></td>
+        <td>kaufmännisches Runden</td>
+        <td>Reale Zahlen</td>
+        <td><code>Math.round(3.5)</code></td>
+        <td>
+          <script>
+              document.write(Math.round(3.5));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>sin(Zahl)</code></td>
+        <td>Sinus</td>
+        <td>Reale Zahlen (Rad)</td>
+        <td><code>Math.sin(Math.PI/2)</code></td>
+        <td>
+          <script>
+              document.write(Math.sin(Math.PI/2));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>sqrt(Zahl)</code></td>
+        <td>Quadratwurzel</td>
+        <td>Reale Zahlen &gt; 0</td>
+        <td><code>Math.sqrt(9)</code></td>
+        <td>
+          <script>
+              document.write(Math.sqrt(9));
+          </script>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row"><code>tan(Zahl)</code></td>
+        <td>Tangens</td>
+        <td>Reale Zahlen (Rad)</td>
+        <td><code>Math.tan(Math.PI/4)</code></td>
+        <td>
+          <script>
+              document.write(Math.tan(Math.PI/4));
+          </script>
+        </td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>

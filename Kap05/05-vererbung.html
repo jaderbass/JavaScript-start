@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vererbung</title>
+</head>
+
+<body>
+
+  <script src="js/Person.js"></script>
+  <script src="js/Mitarbeiter.js"></script>
+
+  <script>
+    
+    const ma1 = new Mitarbeiter("Max Mustermann", 25, "männlich", 4711);
+
+    console.log(ma1);
+    
+    document.write(ma1);
+    
+    ma1.hatGeburtstag();
+    
+    document.write('<br>', ma1);
+
+    /**
+     * ! Übungen
+     * ? Kap05
+     * ? Übungsaufgaben 1.9 u_klasse, 1.10 u_vererbung
+     */
+  </script>
+</body>
+
+</html>
