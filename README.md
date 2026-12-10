@@ -1,4 +1,9 @@
-﻿# JavaScript-start
+﻿# JavaScript Start-Repository
+
+![JavaScript](https://img.shields.io/badge/JavaScript-ES2026-F7DF1E?logo=javascript)
+![HTML5](https://img.shields.io/badge/HTML5-5.2-orange?logo=html5)
+![CSS](https://img.shields.io/badge/StyleSheet-CSS-663399?logo=css&logoColor=dcbbfd)
+![Sass](https://img.shields.io/badge/Dart%20Sass-1.108.2-rgb(191,64,128)?logo=sass)
 
 Dieses Repository dient als Ausgangspunkt für die praktischen Übungen im JavaScript-Grundlagenkurs.
 
