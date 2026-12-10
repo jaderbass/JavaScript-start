@@ -1,16 +1,21 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 <head>
   <meta charset="utf-8">
   <title>Würfel mit Hilfe von Math.random()</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link type="text/css" rel="stylesheet" href="../css/style.min.css">
 </head>
 <body>
-  <div class="wrapper">
+  <header class="site-header">
     <div class="wrapper">
-      <h2>Würfelergebnisse:<h2>
-      <div id="wuerfel">-
-      <script>
+      <h1>Würfel mit Hilfe von Math.random()</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <h2>Würfelergebnisse:</h2>
+    <div id="wuerfel">-
+    <script>
         function RolleWuerfel()  {
           let Zufallszahl = Math.random() * 6;
           return (Math.floor(Zufallszahl) + 1);
@@ -18,8 +23,8 @@
         for(let i = 0; i < 10; i++)
           document.write(RolleWuerfel() + " - ");
       </script>
-      </div>
     </div>
-  </div>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 </html>

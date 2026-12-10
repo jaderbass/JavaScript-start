@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
   <title>Canvas Einführung</title>
   <style>
@@ -11,16 +13,22 @@
     }
   </style>
 </head>
+
 <body>
-  <h1>Canvas Einführung</h1>
-
-  <canvas id="canvas" width="150" height="150">
-    Ihr Browser unterstützt kein Canvas.
-  </canvas>
-
-  <canvas id="flyingSqrs" width="300" height="200"></canvas>
-
-  <script src="js/animate.js" defer></script>
-  <script src="js/canvas.js" defer></script>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Canvas Einführung</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <canvas id="canvas" width="150" height="150">
+      Ihr Browser unterstützt kein Canvas.
+    </canvas>
+    <canvas id="flyingSqrs" width="300" height="200"></canvas>
+    <script src="js/animate.js" defer></script>
+    <script src="js/canvas.js" defer></script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
+
 </html>

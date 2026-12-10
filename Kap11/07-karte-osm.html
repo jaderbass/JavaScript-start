@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Karte mit Open Street Map</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
   <style>
     main {
@@ -22,20 +23,22 @@
       margin: 0;
     }
   </style>
-  
+
   <!-- Wir nutzen die Bibliothek Leaflet https://leafletjs.com/ von Volodymyr Agafonkin. -->
   <link rel="stylesheet" href="css/leaflet.css" />
   <script src="js/leaflet.js"></script>
 </head>
 
 <body>
-  <div class="wrapper">
-    <h1>HTML5 - Geolocation<br>aktuellen Standort in einer OpenStreetmap-Karte ausgeben</h1>
-    <main>
-      <p id="ausgabe"></p>
-      <div id="map"></div>
-    </main>
-  </div>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Karte mit Open Street Map</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <h2>HTML5 - Geolocation<br>aktuellen Standort in einer OpenStreetmap-Karte ausgeben</h2>
+    <p id="ausgabe"></p>
+    <div id="map"></div>
   <script>
     let lat = 0;
     let lon = 0;
@@ -56,6 +59,8 @@
     });
 
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

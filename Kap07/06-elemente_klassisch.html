@@ -4,12 +4,19 @@
 <head>
   <meta charset="utf-8">
   <title>Zugriff auf klassische Attribute</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
 </head>
 
 <body>
-  <img id="b1">
-  <script>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Zugriff auf klassische Attribute</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <img id="b1" src="images/b1.jpg" alt="Am Fluss">
+    <script>
     let b1 = document.querySelector("#b1");
 
     // Zugriff auf Attribute über Objektfelder
@@ -20,6 +27,8 @@
     console.log(b1.id);
     console.log(b1);
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

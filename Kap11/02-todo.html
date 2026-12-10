@@ -5,23 +5,31 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ToDo - List</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
   <link rel="stylesheet" href="css/localstorage-style.css">
 </head>
 
 <body>
-  <div class="wrapper">
-    <div id="box">
-      <h1>Meine Aufgaben</h1>
-      <ol id="todoList" contenteditable="false">
-        <li></li>
-      </ol>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>ToDo - List</h1>
     </div>
-    <button id="edit">Bearbeiten</button>
-    <button id="clear">Leeren</button>
-  </div>
-
-  <script src="js/todo.js"></script>
+  </header>
+  <main class="wrapper">
+    <div class="wrapper">
+      <div id="box">
+        <h2>Meine Aufgaben</h2>
+        <ol id="todoList" contenteditable="false">
+          <li></li>
+        </ol>
+      </div>
+      <button id="edit">Bearbeiten</button>
+      <button id="clear">Leeren</button>
+    </div>
+    <script src="js/todo.js"></script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

@@ -6,31 +6,41 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DOM-Beispiel</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
 </head>
 
 <body id="page">
-  <h1>DOM - Beispiel</h1>
-
-  <p style="font-family: Tahoma;">Erster Absatz</p>
-
-  <div id="wrapper">
-    <p>
-      Zweiter Absatz mit
-      <span style="font-weight:bold;">
-        Fettschrift
-      </span>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>DOM-Beispiel</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <section class="content-box">
+      <h2>Hinweis</h2>
+      <div>
+        Öffne die Entwicklerwerkzeuge mit <strong>F12</strong> und wechsle in den Reiter
+        <strong>Konsole</strong>, um die Ausgabe zu sehen.
+      </div>
+    </section>
+    <h2>DOM - Beispiel</h2>
+    <p style="font-family: Tahoma;">Erster Absatz</p>
+    <div id="wrapper">
+      <p>
+        Zweiter Absatz mit
+        <span style="font-weight:bold;">
+          Fettschrift
+        </span>
+      </p>
+    </div>
+    <p style="font-weight:bold;">
+      Dritter Absatz mit
+      <a href="#">
+        einem Link
+      </a>
     </p>
-  </div>
-
-  <p style="font-weight:bold;">
-    Dritter Absatz mit 
-    <a href="#">
-      einem Link
-    </a>
-  </p>
-
-  <script>
+    <script>
     const abs1 = document.getElementsByTagName("p");
     const abs2 = document.querySelectorAll("p");
 
@@ -47,6 +57,8 @@
 
     console.log(ausgabe);
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

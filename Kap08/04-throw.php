@@ -26,6 +26,7 @@
       }
     </script>
   </p>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

@@ -1,59 +1,79 @@
-﻿<!DOCTYPE html><html lang="de">
+<!DOCTYPE html>
+<html lang="de">
+
 <head>
-   <meta charset="utf-8">
-   <title>Verzweigungen mit if und else</title>
+  <meta charset="utf-8">
+  <title>Verzweigungen mit if und else</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <link rel="stylesheet" href="../css/style.min.css">
 </head>
+
 <body>
-   <script>
-      const a = 12, b = 7;
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Verzweigungen mit if und else</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <section class="content-box">
+      <h2>Hinweis</h2>
+      <p>
+        Öffne die Entwicklerwerkzeuge mit <strong>F12</strong> und wechsle in den Reiter
+        <strong>Konsole</strong>, um die Ausgabe zu sehen.
+      </p>
+    </section>
+    <script>
+    const a = 12, b = 7;
 
-      /**
-       * ! Hinweis:
-       * ? Sollte bei Verzweigungen oder Schleifen nur eine einzige Anweisung angegeben werden
-       * ? können die geschweiften Klammern weggelassen werden. (siehe Beispiel 1 und 2)
-       * 
-       * ? Diese Schreibweise wird allerdings nicht empfohlen.
-       * ? Viele Code-Konventionen legen explizit fest, dass auch in einem solchen Fall
-       * ? Klammern gesetzt werden sollen.
-       * 
-       * ? In einigen Beispielen hier wird allerdings aus Einfachheitsgründen diese Schreibweise benutzt
-       */
-      // 1: Einfache Verzweigung
-      if(a > b)
-         console.info("1: a ist größer als b");
+    /**
+     * ! Hinweis:
+     * ? Sollte bei Verzweigungen oder Schleifen nur eine einzige Anweisung angegeben werden
+     * ? können die geschweiften Klammern weggelassen werden. (siehe Beispiel 1 und 2)
+     * 
+     * ? Diese Schreibweise wird allerdings nicht empfohlen.
+     * ? Viele Code-Konventionen legen explizit fest, dass auch in einem solchen Fall
+     * ? Klammern gesetzt werden sollen.
+     * 
+     * ? In einigen Beispielen hier wird allerdings aus Einfachheitsgründen diese Schreibweise benutzt
+     */
+    // 1: Einfache Verzweigung
+    if (a > b)
+      console.info("1: a ist größer als b");
 
-     
-      // 2: Einfache Verzweigung, mit else
-      if(a < b)
-         console.info("2: a ist kleiner als b");
-      else
-         console.info("2: a ist nicht kleiner als b");
-     
-      // 3: Einfache Verzweigung, mehrere Anweisungen im Block
-      if(a > b)
-      {
-         console.info("3: a ist größer als b");
-         console.info("3: Eine weitere Zeile");
-      }
-   
-      // 4: Mehrfache Verzweigung
-      if(a > b)
-         console.info("4: a ist größer als b");
-      else if(a < b)
-         console.info("4: a ist kleiner als b");
-      else
-         console.info("4: a ist gleich b");
-   
-      // 5: Zeichenketten
-      const land = "Spanien";
-      if(land == "Spanien")
-         console.info("5: Land ist Spanien");
-      if(land != "Spanien")
-         console.info("5: Land ist nicht Spanien");
 
-      // 6: Ternärer Operator
-      const groesser = (a > b) ? a : b;
-      console.info("6: Die größere Zahl ist " + groesser);
-   </script>
+    // 2: Einfache Verzweigung, mit else
+    if (a < b)
+      console.info("2: a ist kleiner als b");
+    else
+      console.info("2: a ist nicht kleiner als b");
+
+    // 3: Einfache Verzweigung, mehrere Anweisungen im Block
+    if (a > b) {
+      console.info("3: a ist größer als b");
+      console.info("3: Eine weitere Zeile");
+    }
+
+    // 4: Mehrfache Verzweigung
+    if (a > b)
+      console.info("4: a ist größer als b");
+    else if (a < b)
+      console.info("4: a ist kleiner als b");
+    else
+      console.info("4: a ist gleich b");
+
+    // 5: Zeichenketten
+    const land = "Spanien";
+    if (land == "Spanien")
+      console.info("5: Land ist Spanien");
+    if (land != "Spanien")
+      console.info("5: Land ist nicht Spanien");
+
+    // 6: Ternärer Operator
+    const groesser = (a > b) ? a : b;
+    console.info("6: Die größere Zahl ist " + groesser);
+  </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
+
 </html>

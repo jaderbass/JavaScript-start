@@ -6,6 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DOM - Knoten löschen</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
   <script>
     function knotenLoeschen() {
@@ -21,21 +22,27 @@
 </head>
 
 <body>
-  <div class="wrapper">
-    <h1>DOM - Knoten löschen</h1>
-    <p id="idAbsatz1">erster Absatz</p>
-    <p id="idAbsatz2">zweiter Absatz</p>
-    <p id="idAbsatz3" style="font-weight:bold;">dritter Absatz</p>
-    <p>
-      <button id="idKnoten">Knoten löschen</button>
-      <button id="idAttribut">Attribut löschen</button>
-    </p>
-  </div>
-
-  <script>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>DOM - Knoten löschen</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <div class="wrapper">
+      <p id="idAbsatz1">erster Absatz</p>
+      <p id="idAbsatz2">zweiter Absatz</p>
+      <p id="idAbsatz3" style="font-weight:bold;">dritter Absatz</p>
+      <p>
+        <button id="idKnoten">Knoten löschen</button>
+        <button id="idAttribut">Attribut löschen</button>
+      </p>
+    </div>
+    <script>
     document.querySelector("#idKnoten").addEventListener("click", knotenLoeschen);
     document.querySelector("#idAttribut").addEventListener("click", attributLoeschen);
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

@@ -1,14 +1,20 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 
 <head>
   <meta charset="utf-8">
   <title>Objekt RegExp</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link type="text/css" rel="stylesheet" href="../css/style.min.css">
 </head>
 
 <body>
-  <div class="wrapper">
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Objekt RegExp</h1>
+    </div>
+  </header>
+  <main class="wrapper">
     <script>
       let Text = "Frau Klößer hat mehrere Buchbestellungen im Wert von 49.90€, 149.90€, 65.35€ und 400.00€ aufgegeben.";
       document.write(Text + "<br><br>Die Bestellwerte im einzeln:<br><hr>");
@@ -17,7 +23,8 @@
       for (let i = 0; i < Bestellwerte.length; i++)
         document.write(Bestellwerte[i] + "<br>");
     </script>
-  </div>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

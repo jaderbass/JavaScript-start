@@ -6,6 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DOM - Tabelle erzeugen</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
   <script>
     function tabelleErzeugen() {
@@ -43,14 +44,20 @@
 </head>
 
 <body>
-  <div class="wrapper">
-    <h1>DOM - Tabelle erzeugen</h1>
-    <button id="getTable">Tabelle erzeugen</button>
-  </div>
-
-  <script>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>DOM - Tabelle erzeugen</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <div class="wrapper">
+      <button id="getTable">Tabelle erzeugen</button>
+    </div>
+    <script>
     document.querySelector("#getTable").addEventListener("click", tabelleErzeugen);
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

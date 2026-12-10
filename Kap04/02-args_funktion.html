@@ -1,14 +1,28 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 
 <head>
   <meta charset="utf-8">
   <title>Funktion mit unbestimmter Anzahl an Parametern</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <link rel="stylesheet" href="../css/style.min.css">
 </head>
 
 <body>
-
-  <script>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Funktion mit unbestimmter Anzahl an Parametern</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <section class="content-box">
+      <h2>Hinweis</h2>
+      <p>
+        Öffne die Entwicklerwerkzeuge mit <strong>F12</strong> und wechsle in den Reiter
+        <strong>Konsole</strong>, um die Ausgabe zu sehen.
+      </p>
+    </section>
+    <script>
 
     function test(par1, par2) {
       console.log("Parameter 1 mit dem Wert: " + par1);
@@ -23,6 +37,8 @@
     test(10, 11, 12, 13, 14, 15, 16);
 
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

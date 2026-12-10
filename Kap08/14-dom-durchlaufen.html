@@ -6,6 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DOM durchlaufen</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
   <script>
     function knoten(verweis, ebene) {
@@ -39,30 +40,34 @@
 </head>
 
 <body>
-  <div class="wrapper">
-    <h1>DOM durchlaufen</h1>
-
-    <p id="idAbsatz">
-      Das
-      <span style="font-style:italic;">
-        ist
-      </span>
-      ein Absatz
-      <span style="font-weight:bold;">
-        mit Markierungen
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>DOM durchlaufen</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <div class="wrapper">
+      <p id="idAbsatz">
+        Das
         <span style="font-style:italic;">
-          auf mehreren
+          ist
         </span>
-      </span>
-      Ebenen.
-    </p>
-
-    <div id="ausgabe"></div>
-  </div>
-
-  <script>
+        ein Absatz
+        <span style="font-weight:bold;">
+          mit Markierungen
+          <span style="font-style:italic;">
+            auf mehreren
+          </span>
+        </span>
+        Ebenen.
+      </p>
+      <div id="ausgabe"></div>
+    </div>
+    <script>
     knoten(document.querySelector("#idAbsatz"), 1);
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

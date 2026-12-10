@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 
 <head>
   <meta charset="utf-8">
   <title>Schutz des DOM-Baums - falscher Zugriff</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
   <script>
     // ? onload ist ein Ereignis, welches gefeuert wird wenn das komplette Dokument inklusive aller eingebunden Skripte und Medien geladen wurde
@@ -17,13 +18,19 @@
 </head>
 
 <body>
-  <div class="wrapper">
-    <h1>Richtiger DOM-Zugriff</h1>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Schutz des DOM-Baums - falscher Zugriff</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <h2>Richtiger DOM-Zugriff</h2>
     <figure>
       <img src="images/b1.jpg" alt="Am Fluss">
       <figcaption id="info">Hier soll der Wert des <code>alt</code>-Attributes stehen.</figcaption>
     </figure>
-  </div>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

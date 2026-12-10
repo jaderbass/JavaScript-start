@@ -1,14 +1,19 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 <head>
   <meta charset="utf-8">
   <title>Objekt Date</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link type="text/css" rel="stylesheet" href="../css/style.min.css">
 </head>
 <body>
-  <div class="wrapper">
-    <h1>Objekt <code>Date</code></h1>
-    <h3>Die aktuelle Uhrzeit</h3>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Objekt Date</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <h2>Die aktuelle Uhrzeit</h2>
     <script>
       let zeit = new Date(); // Variable mit aktuellem Datum und Uhrzeit initialisieren
       document.write("Datum, Uhrzeit: <b>" + zeit.toLocaleString() + " Minuten</b><br>");
@@ -32,6 +37,7 @@
       zeit.setTime(dann);
       document.write("In 150 Tagen ist <b>" + zeit.toLocaleString() + "</b><br>");
     </script>
-  </div>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 </html>

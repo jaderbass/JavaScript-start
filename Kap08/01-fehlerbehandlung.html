@@ -6,12 +6,17 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fehlerbehandlung</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
 </head>
 
 <body>
-  <div class="wrapper">
-    <h1>Fehlerbehandlung</h1>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Fehlerbehandlung</h1>
+    </div>
+  </header>
+  <main class="wrapper">
     <div id="ausgabe"></div>
     <div id="err" style="color: #a00"></div>
     <script src="js/functions.js"></script>
@@ -38,7 +43,8 @@
       const Y = 42;
       document.getElementById("ausgabe").innerHTML = x + " + " + Y;
     </script>
-  </div>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

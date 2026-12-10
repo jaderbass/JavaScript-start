@@ -4,20 +4,26 @@
 <head>
   <meta charset="utf-8">
   <title>Bildschirmdaten</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
 </head>
 
 <body>
-  <div class="wrapper">
-    <h1>Objekt <code>screen</code></h1>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Bildschirmdaten</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <h2>Objekt <code>screen</code></h2>
     <script type="text/javascript">
     
       document.write("Breite & Höhe mit <code>width</code> & <code>height</code>: " + screen.width + " x " + screen.height + "<br>");
       document.write("Sichtbare Breite & Höhe mit <code>availWidth</code> & <code>availHeight</code>: " + screen.availWidth + " x " + screen.availHeight + "<br>");
       document.write("Verwendete Farbtiefe mit <code>colorDepth</code>: " + screen.colorDepth + "Bit");
     </script>
-  </div>
-
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

@@ -5,21 +5,27 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FileAPI</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
 </head>
 
 <body>
-  <div class="wrapper">
-    <h1>FileAPI</h1>
-    <div>
-      <input type="file" name="chooseFile" id="chooseFile">
-      <button id="showFile">Datei anzeigen</button>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>FileAPI</h1>
     </div>
-    <div>
-      <iframe id="iframe" width="500" height="500"></iframe>
+  </header>
+  <main class="wrapper">
+    <div class="wrapper">
+      <div>
+        <input type="file" name="chooseFile" id="chooseFile">
+        <button id="showFile">Datei anzeigen</button>
+      </div>
+      <div>
+        <iframe id="iframe" width="500" height="500"></iframe>
+      </div>
     </div>
-  </div>
-  <script>
+    <script>
     function saveFile(file) {
       // neue Instanz der FileReader-Klasse erstellen
       // die FileReader-Klasse arbeitet asynchron
@@ -76,6 +82,8 @@
       document.querySelector("#showFile").addEventListener("click", showFile);
     });
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

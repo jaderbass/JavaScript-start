@@ -1,25 +1,29 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 
 <head lang="de">
   <meta charset="utf-8">
   <title>Bubble</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="css/bubble.css">
+  <link rel="stylesheet" href="../css/style.min.css">
 </head>
 
 <body>
-  <h1>Die Bubble-Phase</h1>
-
-  <div id="wrapper">
-    <div id="klickbereich">
-      <button id="klickmich">Klick mich an!</button>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Bubble</h1>
     </div>
-
-    <div id="antwort"></div>
-  </div>
-
-
-  <script>
+  </header>
+  <main class="wrapper">
+    <h2>Die Bubble-Phase</h2>
+    <div id="wrapper">
+      <div id="klickbereich">
+        <button id="klickmich">Klick mich an!</button>
+      </div>
+      <div id="antwort"></div>
+    </div>
+    <script>
     let output        = document.querySelector("#antwort");
     let klickmich     = document.querySelector("#klickmich");
     let klickbereich  = document.querySelector("#klickbereich");
@@ -48,6 +52,8 @@
       output.innerHTML += "Auf den <b>Root-Element</b> wurde geklickt.<br>";
     });
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

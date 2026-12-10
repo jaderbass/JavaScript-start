@@ -20,6 +20,21 @@ body {
   }
 }
 
+.content-box {
+  background: #edefee;
+  border-radius: 12px;
+  border: 1px solid #dee2e6;
+  border-left-color: #aa210f;
+  border-left-width: 5px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+.content-box h2 {
+  color: #aa210f;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
 /* ? === Typo === */
 h1,
 h2,
@@ -111,7 +126,6 @@ nav a {
 table {
   border-color: #dee2e6;
   border-collapse: collapse;
-  max-width: 100%;
 }
 
 tbody,

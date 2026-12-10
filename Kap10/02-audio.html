@@ -1,22 +1,30 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 
 <head>
   <meta charset="utf-8">
   <title>HTML5 Audio Player </title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
 </head>
 
 <body>
-  <!-- ! Die Audio- und Video-Dateien bitte unter https://kurse.jaderbass.de/?page=html (media.zip) herunterladen und die beiden Ordner 'audio' und 'video' in den Ordner 'Kap10' entpacken! -->
-  <div class="wrapper">
-    <audio controls="controls">
-      <source src="audio/song.ogg" type="audio/ogg">
-      <source src="audio/song.mp3" type="audio/mpeg">
-      Your browser does not support the audio element.
-    </audio>
-  </div>
-
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>HTML5 Audio Player </h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <!-- ! Die Audio- und Video-Dateien bitte unter https://kurse.jaderbass.de/?page=html (media.zip) herunterladen und die beiden Ordner 'audio' und 'video' in den Ordner 'Kap10' entpacken! -->
+    <div class="wrapper">
+      <audio controls="controls">
+        <source src="audio/song.ogg" type="audio/ogg">
+        <source src="audio/song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

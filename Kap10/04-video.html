@@ -6,14 +6,19 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Video mit JavaScript steuern</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="css/simple-line-icons.css">
   <link rel="stylesheet" href="../css/style.min.css">
   <link rel="stylesheet" href="css/video.css">
 </head>
 
 <body>
-  <div class="wrapper">
-    <h1>Video mit JavaScript steuern</h1>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Video mit JavaScript steuern</h1>
+    </div>
+  </header>
+  <main class="wrapper">
     <video preload="metadata" playsinline id="video" controls>
       <source src="video/mm.ogv" type="video/ogv">
       <source src="video/mm.mp4" type="video/mp4">
@@ -29,7 +34,8 @@
       <span id="rewind" class="icon-control-rewind"></span>
     </div>
     <script src="js/video.js" defer></script>
-  </div>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 
 <head>
-	<meta charset="utf-8">
-	<title>Formulareigenschaften : Auswahlliste</title>
-	<link rel="stylesheet" href="../css/style.min.css">
-	<script>
+  <meta charset="utf-8">
+  <title>Formulareigenschaften : Auswahlliste</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <link rel="stylesheet" href="../css/style.min.css">
+  <script>
 		window.onload = function () {
 			durchlauf();
 			document.getElementsByName("auswahl[]")[0].onchange = durchlauf;
@@ -30,19 +31,25 @@
 </head>
 
 <body>
-	<div class="wrapper">
-		<h1>Anzeige der Eigenschaften der ausgewählten Elemente</h1>
-		<form id="form1">
-			<select name="auswahl[]" size="4" multiple>
-				<option value="Hahn">Der laute Hahn</option>
-				<option value="Katze" selected>Die sanfte Katze</option>
-				<option value="Hund">Der treue Hund</option>
-				<option>Der schlaue Esel</option>
-			</select>
-			<hr />
-		</form>
-		<div id="ausgabe"></div>
-	</div>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Formulareigenschaften : Auswahlliste</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+  <h2>Anzeige der Eigenschaften der ausgewählten Elemente</h2>
+  <form id="form1">
+    <select name="auswahl[]" size="4" multiple>
+      <option value="Hahn">Der laute Hahn</option>
+      <option value="Katze" selected>Die sanfte Katze</option>
+      <option value="Hund">Der treue Hund</option>
+      <option>Der schlaue Esel</option>
+    </select>
+    <hr />
+  </form>
+  <div id="ausgabe"></div>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

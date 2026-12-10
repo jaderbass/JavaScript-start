@@ -1,18 +1,26 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
+
 <head>
   <meta charset="utf-8">
   <title>Objekt Image</title>
-<link type="text/css" rel="stylesheet" href="../css/style.min.css">
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <link type="text/css" rel="stylesheet" href="../css/style.min.css">
 </head>
+
 <body>
-  <h1>Objekt <code>Image</code></h1>
-  <h2>Arbeit mit Bildern</h2>
-  <img id="bild">
-  <script>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Objekt Image</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <h2>Arbeit mit Bildern</h2>
+    <img id="bild" src="images/bild.jpg" alt="Grogu">
+    <script>
 
     let bild = new Image();
-    bild.src = 'bild.jpg';
+    bild.src = 'images/bild.jpg';
     bild.width = 100;
     bild.alt = "Grogu";
 
@@ -21,5 +29,8 @@
     document.querySelector("#bild").alt = bild.alt;
 
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
+
 </html>

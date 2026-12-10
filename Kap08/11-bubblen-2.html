@@ -1,88 +1,78 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 
 <head lang="de">
   <meta charset="utf-8">
   <title>Bubble</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="css/bubble.css">
+  <link rel="stylesheet" href="../css/style.min.css">
 </head>
 
 <body>
-  <div class="container">
-    <h1>Die Bubble-Phase</h1>
-    <div class="bubbeling">
-
-      <div class="capture caseB">
-	  
-        <h6>bubble false</h6>
-        <pre class="conso resultB">&nbsp;</pre>
-        
-		    <ul>
-          <li><span>Element 1</span></li>
-          <li><span>Element 2</span>
-            <ul>
-              <li><span>Element 3</span></li>
-              <li><span>Element 4</span></li>
-            </ul>
-          </li>
-          <li><span>Element 5</span>
-            <ul>
-              <li><span>Element 6</span></li>
-              <li><span>Element 7</span>
-                <ul>
-                  <li><span>Element 8</span></li>
-                  <li><span>Element 9</span></li>
-                </ul>
-              </li>
-            </ul>
-          </li>
-          <li><span>Element 10</span></li>
-        </ul>
-		
-      </div>
-	  
-      <div class="capture caseC">
-	  
-        <h6>bubble true – capture</h6>
-        <pre class="conso resultC">&nbsp;</pre>
-		
-        <ul>
-          <li><span>Element 1</span></li>
-          <li><span>Element 2</span>
-		  
-            <ul>
-              <li><span>Element 3</span></li>
-              <li><span>Element 4</span></li>
-            </ul>
-			
-          </li>
-          <li><span>Element 5</span>
-		  
-            <ul>
-              <li><span>Element 6</span></li>
-              <li><span>Element 7</span>
-			  
-                <ul>
-                  <li><span>Element 8</span></li>
-                  <li><span>Element 9</span></li>
-                </ul>
-				
-              </li>
-			  
-            </ul>
-			
-          </li>
-          <li><span>Element 10</span></li>
-        </ul>
-		
-      </div>
-	  
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Bubble</h1>
     </div>
-	
-    <div id="antwort"></div>
-  </div>
-
-  <script>
+  </header>
+  <main class="wrapper">
+    <div class="container">
+      <h2>Die Bubble-Phase</h2>
+      <div class="bubbeling">
+        <div class="capture caseB">
+          <h3>bubble false</h3>
+          <pre class="conso resultB">&nbsp;</pre>
+          <ul>
+            <li><span>Element 1</span></li>
+            <li><span>Element 2</span>
+              <ul>
+                <li><span>Element 3</span></li>
+                <li><span>Element 4</span></li>
+              </ul>
+            </li>
+            <li><span>Element 5</span>
+              <ul>
+                <li><span>Element 6</span></li>
+                <li><span>Element 7</span>
+                  <ul>
+                    <li><span>Element 8</span></li>
+                    <li><span>Element 9</span></li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li><span>Element 10</span></li>
+          </ul>
+        </div>
+        <div class="capture caseC">
+          <h3>bubble true – capture</h3>
+          <pre class="conso resultC">&nbsp;</pre>
+          <ul>
+            <li><span>Element 1</span></li>
+            <li><span>Element 2</span>
+              <ul>
+                <li><span>Element 3</span></li>
+                <li><span>Element 4</span></li>
+              </ul>
+            </li>
+            <li><span>Element 5</span>
+              <ul>
+                <li><span>Element 6</span></li>
+                <li><span>Element 7</span>
+                  <ul>
+                    <li><span>Element 8</span></li>
+                    <li><span>Element 9</span></li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li><span>Element 10</span></li>
+          </ul>
+        </div>
+      </div>
+      <div id="antwort"></div>
+    </div>
+    <script>
     const caseB = document.querySelectorAll(".caseB li");
     for (const elem of caseB) {
       elem.addEventListener("click", function () {
@@ -97,6 +87,8 @@
       }, true)
     }
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

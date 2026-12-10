@@ -1,14 +1,20 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 <head>
   <meta charset="utf-8">
-  <link type="text/css" rel="stylesheet" href="../css/style.min.css">
   <title>Math-Objekt</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <link type="text/css" rel="stylesheet" href="../css/style.min.css">
 </head>
 <body>
-  <div class="wrapper">
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Math-Objekt</h1>
+    </div>
+  </header>
+  <main class="wrapper">
     <h2>Mathematische Funktionen</h2>
-    <table summary="Übersicht der mathematischen Funktionen" id="zellen">
+    <table id="zellen">
       <tr>
         <th scope="col">Methode</th>
         <th scope="col">Bedeutung</th>
@@ -17,7 +23,7 @@
         <th scope="col">Ausgabe</th>
       </tr>
       <tr>
-        <th scope="row"><code>abs(Zahl)</code></td>
+        <th scope="row"><code>abs(Zahl)</code></th>
         <td>Absolutwert</td>
         <td>Reale Zahlen</td>
         <td><code>Math.abs(-9)</code></td>
@@ -28,7 +34,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>acos(Zahl)</code></td>
+        <th scope="row"><code>acos(Zahl)</code></th>
         <td>Arcuscosinus</td>
         <td>[-1;1]</td>
         <td><code>Math.acos(-1)</code></td>
@@ -39,7 +45,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>asin(Zahl)</code></td>
+        <th scope="row"><code>asin(Zahl)</code></th>
         <td>Arcussinus</td>
         <td>[-1;1]</td>
         <td><code>Math.asin(0.5)</code></td>
@@ -50,7 +56,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>atan(Zahl)</code></td>
+        <th scope="row"><code>atan(Zahl)</code></th>
         <td>Arcustangens</td>
         <td>[-1;1]</td>
         <td><code>Math.atan(-0.5)</code></td>
@@ -61,7 +67,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>ceil(Zahl)</code></td>
+        <th scope="row"><code>ceil(Zahl)</code></th>
         <td>Aufrunden zur nächsten Ganzzahl</td>
         <td>Reale Zahlen</td>
         <td><code>Math.ceil(9.3)</code></td>
@@ -72,7 +78,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>cos(Zahl)</code></td>
+        <th scope="row"><code>cos(Zahl)</code></th>
         <td>Cosinus</td>
         <td>Reale Zahlen (Rad)</td>
         <td><code>Math.cos(Math.PI)</code></td>
@@ -83,7 +89,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>exp(Zahl)</code></td>
+        <th scope="row"><code>exp(Zahl)</code></th>
         <td> Exponentialwert der Zahl auf Basis der Eulerschen Konstanten
           E</td>
         <td>Reale Zahlen</td>
@@ -95,7 +101,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>floor(Zahl)</code></td>
+        <th scope="row"><code>floor(Zahl)</code></th>
         <td>Abrunden zur nächsten Ganzzahl</td>
         <td>Reale Zahlen</td>
         <td><code>Math.floor(3.9)</code></td>
@@ -106,7 +112,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>log(Zahl)</code></td>
+        <th scope="row"><code>log(Zahl)</code></th>
         <td>Natürlicher Logarithmus</td>
         <td>Reale Zahlen &gt; 0</td>
         <td><code>Math.log(3.9)</code></td>
@@ -117,7 +123,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>max(Zahl1, Zahl2)</code></td>
+        <th scope="row"><code>max(Zahl1, Zahl2)</code></th>
         <td>Rückgabe der größeren Zahl</td>
         <td>Reale Zahlen</td>
         <td><code>Math.max(9,3)</code></td>
@@ -128,7 +134,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>min(Zahl1, Zahl2)</code></td>
+        <th scope="row"><code>min(Zahl1, Zahl2)</code></th>
         <td>Rückgabe der kleineren Zahl</td>
         <td>Reale Zahlen</td>
         <td><code>Math.min(9,3)</code></td>
@@ -139,7 +145,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>pow(Zahl1, Zahl2)</code></td>
+        <th scope="row"><code>pow(Zahl1, Zahl2)</code></th>
         <td>Exponentialfunktion &quot;Zahl1 hoch Zahl2&quot;</td>
         <td>Reale Zahlen</td>
         <td><code>Math.pow(9,3)</code></td>
@@ -150,7 +156,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>random()</code></td>
+        <th scope="row"><code>random()</code></th>
         <td>Zufallszahl zwischen 0 und 1</td>
         <td>&nbsp;</td>
         <td><code>Math.random()</code></td>
@@ -161,7 +167,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>round(Zahl)</code></td>
+        <th scope="row"><code>round(Zahl)</code></th>
         <td>kaufmännisches Runden</td>
         <td>Reale Zahlen</td>
         <td><code>Math.round(3.5)</code></td>
@@ -172,7 +178,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>sin(Zahl)</code></td>
+        <th scope="row"><code>sin(Zahl)</code></th>
         <td>Sinus</td>
         <td>Reale Zahlen (Rad)</td>
         <td><code>Math.sin(Math.PI/2)</code></td>
@@ -183,7 +189,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>sqrt(Zahl)</code></td>
+        <th scope="row"><code>sqrt(Zahl)</code></th>
         <td>Quadratwurzel</td>
         <td>Reale Zahlen &gt; 0</td>
         <td><code>Math.sqrt(9)</code></td>
@@ -194,7 +200,7 @@
         </td>
       </tr>
       <tr>
-        <th scope="row"><code>tan(Zahl)</code></td>
+        <th scope="row"><code>tan(Zahl)</code></th>
         <td>Tangens</td>
         <td>Reale Zahlen (Rad)</td>
         <td><code>Math.tan(Math.PI/4)</code></td>
@@ -205,6 +211,7 @@
         </td>
       </tr>
     </table>
-  </div>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 </html>

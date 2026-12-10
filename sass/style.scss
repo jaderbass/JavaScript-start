@@ -33,6 +33,22 @@ body {
   }
 }
 
+.content-box {
+  background: $light;
+  border-radius: 12px;
+  border: $border-width solid $border-color;
+  border-left-color: $accent-color;
+  border-left-width: 5px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 14px rgba(0,0,0,.08);
+
+  h2 {
+    color: $accent-color;
+    margin-top: 0;
+    margin-bottom: 1rem;
+  }
+}
+
 /* ? === Typo === */
 h1,
 h2,

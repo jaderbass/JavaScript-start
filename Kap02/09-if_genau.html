@@ -1,13 +1,28 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="de">
 
 <head>
   <meta charset="utf-8">
   <title>Wert und Typ prüfen</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <link rel="stylesheet" href="../css/style.min.css">
 </head>
 
 <body>
-  <script>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Wert und Typ prüfen</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <section class="content-box">
+      <h2>Hinweis</h2>
+      <p>
+        Öffne die Entwicklerwerkzeuge mit <strong>F12</strong> und wechsle in den Reiter
+        <strong>Konsole</strong>, um die Ausgabe zu sehen.
+      </p>
+    </section>
+    <script>
     const a = 4711;
     const b = "4711";
     const c = 4711;
@@ -28,6 +43,8 @@
     else
       console.info("Nicht a === b");
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

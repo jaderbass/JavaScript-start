@@ -5,15 +5,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Erweiterte Geolocation-Angaben</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
 </head>
 
 <body>
-  <h1>Erweiterte Geolocation-Angaben</h1>
-
-  <div id="ausgabe"></div>
-
-  <script>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Erweiterte Geolocation-Angaben</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <div id="ausgabe"></div>
+    <script>
     "use strict";
     document.addEventListener("DOMContentLoaded", () => {
       const ausgabe = document.querySelector("#ausgabe");
@@ -55,6 +59,8 @@
     });
     window.addEventListener("error", errorHandler);
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

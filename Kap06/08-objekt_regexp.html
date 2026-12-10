@@ -1,13 +1,19 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 <head>
   <meta charset="utf-8">
   <title>Objekt RegExp</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link type="text/css" rel="stylesheet" href="../css/style.min.css">
 </head>
 <body>
-  <div class="wrapper">
-    <h3>Methoden von <code>RegExp()</code></h3>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Objekt RegExp</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <h2>Methoden von <code>RegExp()</code></h2>
     <script>
       let Text = "Frau Klößer hat Bücher im Wert von 49,90€ bestellt und muss diese innerhalb der nächsten 14 Tage bezahlen.";
       document.write("Vorgabewert:<br>" + Text);
@@ -28,6 +34,7 @@
       document.write(Suche.test(Text) + "<br>");
       document.write(Suche.exec(Text));
     </script>
-  </div>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 </html>

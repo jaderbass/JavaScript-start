@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
   <title>DOM - Knoten hinzufügen</title>
   <script>
@@ -33,19 +34,25 @@
 </head>
 
 <body>
-  <div class="wrapper">
-    <h1>DOM - Knoten hinzufügen</h1>
-    <p id="idAbsatz1">1. Absatz</p>
-    <p id="idAbsatz2">2. Absatz</p>
-    <p id="idAbsatz3">3. Absatz</p>
-    <button id="idAnhaengen">Anhängen</button>
-    <button id="idEinschieben">Einschieben</button>
-  </div>
-
-  <script>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>DOM - Knoten hinzufügen</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <div class="wrapper">
+      <p id="idAbsatz1">1. Absatz</p>
+      <p id="idAbsatz2">2. Absatz</p>
+      <p id="idAbsatz3">3. Absatz</p>
+      <button id="idAnhaengen">Anhängen</button>
+      <button id="idEinschieben">Einschieben</button>
+    </div>
+    <script>
     document.querySelector("#idAnhaengen").addEventListener("click", anhaengen);
     document.querySelector("#idEinschieben").addEventListener("click", einschieben);
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

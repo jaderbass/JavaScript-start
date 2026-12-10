@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Drag'n'drop</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
   <style>
     .dropzone {
@@ -19,13 +20,17 @@
 </head>
 
 <body>
-  <div class="wrapper">
-    <h1>Drag'n'drop</h1>
-    <div class="dropzone"></div>
-    <img id="draggedItem" src="images/bild.jpg" alt="Baby Yoda Drink" draggable="true">
-  </div>
-
-  <script>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Drag'n'drop</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <div class="wrapper">
+      <div class="dropzone"></div>
+      <img id="draggedItem" src="images/bild.jpg" alt="Baby Yoda Drink" draggable="true">
+    </div>
+    <script>
     const dropzone = document.querySelector(".dropzone");
     const draggedItem = document.querySelector("#draggedItem");
 
@@ -47,6 +52,8 @@
       event.target.appendChild(document.getElementById(data));
     }
   </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>

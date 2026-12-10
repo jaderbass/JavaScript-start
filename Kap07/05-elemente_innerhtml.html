@@ -1,32 +1,44 @@
 <!DOCTYPE html>
 <html lang="de">
-  <head>
-    <meta charset="utf-8" />
-    <title>Zugriff auf Textelemente</title>
-    <link rel="stylesheet" href="../css/style.min.css">
-  </head>
-  <body>
-    <h1 id="u1"></h1>
+
+<head>
+  <meta charset="utf-8" />
+  <title>Zugriff auf Textelemente</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <link rel="stylesheet" href="../css/style.min.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Zugriff auf Textelemente</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <h2 id="u1"></h2>
     <div id="d1"></div>
-
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur sapiente optio vitae magnam, excepturi mollitia porro, tempora dignissimos voluptatibus, eaque commodi sint error officiis at! Molestiae fugit nulla facere ullam?</p>
-
-    <p>Blanditiis numquam quisquam maxime quod dolorum odio quam totam, officia impedit est nemo esse nisi tempore necessitatibus, ipsam fuga eos non accusamus. Nostrum quod quis ut numquam mollitia laudantium deleniti.</p>
-
-    <p>Totam distinctio expedita quae ducimus dolore, sapiente assumenda dolorum velit dolor sit maxime dolores porro provident ut quis vero earum ullam rem harum fuga voluptas quod itaque quasi. Molestiae, nesciunt.</p>
-
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur sapiente optio vitae magnam, excepturi
+      mollitia porro, tempora dignissimos voluptatibus, eaque commodi sint error officiis at! Molestiae fugit nulla facere
+      ullam?</p>
+    <p>Blanditiis numquam quisquam maxime quod dolorum odio quam totam, officia impedit est nemo esse nisi tempore
+      necessitatibus, ipsam fuga eos non accusamus. Nostrum quod quis ut numquam mollitia laudantium deleniti.</p>
+    <p>Totam distinctio expedita quae ducimus dolore, sapiente assumenda dolorum velit dolor sit maxime dolores porro
+      provident ut quis vero earum ullam rem harum fuga voluptas quod itaque quasi. Molestiae, nesciunt.</p>
     <script>
-      // Elemente selektieren und Text zuweisen
-      // Elemente per ID-Zugriff selektieren
-      document.getElementById("u1").innerHTML = "<i>Die Überschrift</i>";
+    // Elemente selektieren und Text zuweisen
+    // Elemente per ID-Zugriff selektieren
+    document.getElementById("u1").innerHTML = "<i>Die Überschrift</i>";
 
-      document.getElementById("d1").innerHTML = "<b>Ich im DIV</b>";
+    document.getElementById("d1").innerHTML = "<b>Ich im DIV</b>";
 
-      const abs = document.getElementsByTagName("p");
+    const abs = document.getElementsByTagName("p");
 
-      console.log(abs[1]);
-        
-      abs[1].textContent = "Text geändert";
-    </script>
-  </body>
+    console.log(abs[1]);
+
+    abs[1].textContent = "Text geändert";
+  </script>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
+</body>
+
 </html>

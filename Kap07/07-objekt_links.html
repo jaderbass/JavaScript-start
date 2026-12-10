@@ -4,34 +4,40 @@
 <head>
   <meta charset="utf-8">
   <title>Das Objektfeld Hyperlinks</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
   <link rel="stylesheet" href="../css/style.min.css">
 </head>
 
 <body>
-  <h1>Objekt <code>links</code></h1>
-  <p>
-    <a href="https://www.google.de/" name="link1">Google</a> |
-    <a href="https://www.bing.com" target="neu">Bing</a> |
-    <a href="https://www.selfhtml.org" target="_blank" name="SelfHTML">SelfHTML</a> |
-    <a href="https://www.iad.de" target="neu">IAD</a> |
-    <a href="https://kurse.jaderbass.de">Kurse von JAderBass.de</a>
-  </p>
-  
-  <div id="info"></div>
-
-  <script>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1>Das Objektfeld Hyperlinks</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <h2>Objekt <code>links</code></h2>
+    <p>
+      <a href="https://www.google.de/" id="link1">Google</a> |
+      <a href="https://www.bing.com" target="neu">Bing</a> |
+      <a href="https://www.selfhtml.org" target="_blank" id="SelfHTML">SelfHTML</a> |
+      <a href="https://www.iad.de" target="neu">IAD</a> |
+      <a href="https://kurse.jaderbass.de">Kurse von JAderBass.de</a>
+    </p>
+    <div id="info"></div>
+    <script>
     let info = document.querySelector("#info");
     info.innerHTML = "Anzahl der Hyperlinks: <b>" + document.links.length + "</b><br>";
     for (let i = 0; i < document.links.length; i++ ) {
       info.innerHTML += "<b><i>" + ( (i + 1) + ". Link:"  + "</i></b><br>" +
-        "Name: <b>"    + document.links[i].name   + "</b><br>" +
+        "ID: <b>"      + document.links[i].id     + "</b><br>" +
         "Ziel: <b>"    + document.links[i].target + "</b><br>" +
         "Verweis: <b>" + document.links[i]        + "</b><br>" +
         "Text: <b>"    + document.links[i].text   + "</b><hr>");
     }
 
   </script>
-
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
 </body>
 
 </html>
