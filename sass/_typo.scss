@@ -1,0 +1,63 @@
+@use "variables" as *;
+
+/* ? === Typo === */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: normal;
+  color: $heading-color;
+}
+
+h1 {
+  color: $accent-color;
+}
+
+code {
+  color: $code-color;
+}
+
+pre {
+  padding: 1rem;
+  background-color: $border-color;
+  border-radius: 0.25rem;
+  color: $code-color;
+  border: 1px solid $border-color;
+}
+
+pre,
+code {
+  font-size: 1.2em;
+}
+
+math {
+  font-size: xx-large;
+  color: darkgreen;
+  display: block;
+}
+
+a {
+  color: $code-color;
+}
+
+.success {
+  color: $success-color;
+}
+
+.danger {
+  color: $accent-color;
+}
+
+.active {
+  color: $code-color;
+}
+
+.muted {
+  color: $muted-color;
+}
+
+.text-right {
+  text-align: right;
+}

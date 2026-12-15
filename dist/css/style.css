@@ -35,6 +35,91 @@ body {
   margin-bottom: 1rem;
 }
 
+.hint {
+  background: #f5f7ff;
+  border-left: 4px solid #6c7cff;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: #1d2450;
+}
+
+hr {
+  margin: 1rem 0;
+  color: inherit;
+  border: 0;
+  border-top: 1px solid rgb(33, 37, 41);
+  opacity: 0.25;
+}
+
+#info,
+#fullImg {
+  margin-top: 1rem;
+}
+
+select {
+  display: block;
+  width: 75%;
+  padding: 0.5625rem 2.25rem 0.5625rem 0.75rem;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #41403c;
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 16px 12px;
+  border: 1px solid #dee2e6;
+  border-radius: 0.375rem;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+@media screen and (min-width: 768px) {
+  select {
+    width: 25%;
+  }
+}
+
+button,
+input[type=submit],
+input[type=reset] {
+  width: auto;
+  display: inline-block;
+  padding: 0.375rem 0.75rem;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  cursor: pointer;
+  border: 1px solid #dee2e6;
+  border-radius: 0.375rem;
+  background-color: rgba(var(--bg-rgb), 0.05);
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+button:hover,
+input[type=submit]:hover,
+input[type=reset]:hover {
+  background-color: rgba(var(--bg-rgb), 0.1);
+}
+
+.icon {
+  text-decoration: none;
+  cursor: pointer;
+}
+.icon svg {
+  width: 24px;
+  height: auto;
+}
+
+#pu_del {
+  position: absolute;
+  width: 329px;
+  left: calc(50% - 164.5px);
+  top: 100px;
+  background-color: #edefee;
+  border: 1px solid #dee2e6;
+  border-radius: 0.375rem;
+  padding: 1rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  transition: opacity 300ms ease-in-out;
+}
+
 /* ? === Typo === */
 h1,
 h2,
@@ -73,24 +158,8 @@ math {
   display: block;
 }
 
-.hint {
-  background: #f5f7ff;
-  border-left: 4px solid #6c7cff;
-  padding: 10px 12px;
-  border-radius: 10px;
-  color: #1d2450;
-}
-
 a {
   color: #2F5496;
-}
-
-hr {
-  margin: 1rem 0;
-  color: inherit;
-  border: 0;
-  border-top: 1px solid rgb(33, 37, 41);
-  opacity: 0.25;
 }
 
 .success {
@@ -105,13 +174,12 @@ hr {
   color: #2F5496;
 }
 
-.text-right {
-  text-align: right;
+.muted {
+  color: #86847a;
 }
 
-#info,
-#fullImg {
-  margin-top: 1rem;
+.text-right {
+  text-align: right;
 }
 
 /* ? === Navigation === */
@@ -198,48 +266,6 @@ textarea {
   }
 }
 
-select {
-  display: block;
-  width: 75%;
-  padding: 0.5625rem 2.25rem 0.5625rem 0.75rem;
-  font-size: 1rem;
-  font-weight: 400;
-  line-height: 1.5;
-  color: #41403c;
-  background-repeat: no-repeat;
-  background-position: right 0.75rem center;
-  background-size: 16px 12px;
-  border: 1px solid #dee2e6;
-  border-radius: 0.375rem;
-  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
-}
-@media screen and (min-width: 768px) {
-  select {
-    width: 25%;
-  }
-}
-
-button,
-input[type=submit],
-input[type=reset] {
-  width: auto;
-  display: inline-block;
-  padding: 0.375rem 0.75rem;
-  text-align: center;
-  text-decoration: none;
-  vertical-align: middle;
-  cursor: pointer;
-  border: 1px solid #dee2e6;
-  border-radius: 0.375rem;
-  background-color: rgba(var(--bg-rgb), 0.05);
-  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
-}
-button:hover,
-input[type=submit]:hover,
-input[type=reset]:hover {
-  background-color: rgba(var(--bg-rgb), 0.1);
-}
-
 input[type=checkbox],
 input[type=radio] {
   display: inline;
@@ -247,26 +273,4 @@ input[type=radio] {
   height: 1em;
   margin-top: 0.25em;
   border: 1px solid #dee2e6 !important;
-}
-
-.icon {
-  text-decoration: none;
-  cursor: pointer;
-}
-.icon svg {
-  width: 24px;
-  height: auto;
-}
-
-#pu_del {
-  position: absolute;
-  width: 329px;
-  left: calc(50% - 164.5px);
-  top: 100px;
-  background-color: #edefee;
-  border: 1px solid #dee2e6;
-  border-radius: 0.375rem;
-  padding: 1rem;
-  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
-  transition: opacity 300ms ease-in-out;
 }/*# sourceMappingURL=style.css.map */

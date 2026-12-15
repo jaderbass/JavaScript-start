@@ -1,0 +1,43 @@
+@use "variables" as *;
+
+/* ? === Forms === */
+form {
+  &>p,
+  &>div {
+    margin-bottom: 1rem;
+  }
+}
+
+label {
+  margin-bottom: 0.5rem;
+  display: inline-block;
+}
+
+input,
+textarea {
+  margin: 0;
+  display: block;
+  width: 75%;
+  padding: .375rem .75rem;
+  font-family: sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  background-color: #fff;
+  background-clip: padding-box;
+
+  @media screen and (min-width: 768px) {
+    width: 25%;
+  }
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  display: inline;
+  width: 1em;
+  height: 1em;
+  margin-top: .25em;
+  border: $border-width solid $border-color !important;
+}

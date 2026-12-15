@@ -1,0 +1,10 @@
+@use "variables" as *;
+
+/* ? === Navigation === */
+nav {
+  margin-bottom: 1rem;
+
+  a {
+    color: $accent-color;
+  }
+}
