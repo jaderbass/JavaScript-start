@@ -1,5 +1,6 @@
 // Kursnavigation: Kursseiten und Zusatzmaterial werden hier gepflegt.
 // Übungsdateien werden automatisch über die Verzeichnisauflistung ermittelt.
+// ! Das funktioniert nur mit der Live-Server-Erweiterung von Ritwick Dey
 
 (async () => {
   "use strict";
