@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kap09, Übung 1</title>
+  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <link rel="stylesheet" href="../css/style.min.css">
+  <style>
+    form>div {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    label {
+      width: 5rem;
+    }
+
+    input {
+      display: inline;
+    }
+
+    .invalid-input {
+      border-color: #a00;
+      outline: 0;
+    }
+
+    form .hint {
+      display: block;
+      visibility: hidden;
+      font-size: 0.8rem;
+      padding: 5px 6px;
+      margin-bottom: 1rem;
+      margin-left: 6rem;
+    }
+
+    form .show {
+      visibility: visible;
+    }
+
+    form .hint.is-invalid {
+      visibility: visible;
+      background: #fff5f5;
+      border-left-color: #a00;
+      color: #a00;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrapper">
+      <h1><span class="muted">Übung Kap 09</span>: </h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <form id="form">
+      <div>
+        <label for="lastname">Nachname:</label>
+        <input type="text" name="lastname" id="lastname">
+      </div>
+      <span class="hint"></span>
+      <div>
+        <label for="firstname">Vorname:</label>
+        <input type="text" name="firstname" id="firstname">
+      </div>
+      <span class="hint"></span>
+      <div>
+        <label for="city">Ort:</label>
+        <input type="text" name="city" id="city">
+      </div>
+      <span class="hint"></span>
+      <div>
+        <label for="zip">PLZ:</label>
+        <input type="text" name="zip" id="zip">
+      </div>
+      <span class="hint"></span>
+      <div>
+        <label for="height">Größe<br><small>(in cm)</small>:</label>
+        <input type="number" name="height" id="height">
+      </div>
+      <span class="hint show">Bitte geben Sie hier einen Wert zwischen <b>60</b> und <b>290</b> cm ein!</span>
+      <div>
+        <label for="weight">Gewicht<br><small>(in kg)</small>:</label>
+        <input type="number" name="weight" id="weight">
+      </div>
+      <span class="hint show">Bitte geben Sie hier einen Wert zwischen <b>40</b> und <b>150</b> kg ein!</span>
+      <div>
+        <label for="age">Alter:</label>
+        <input type="number" name="age" id="age">
+      </div>
+      <span class="hint show">Bitte geben Sie hier einen Wert zwischen <b>18</b> und <b>120</b> ein!</span>
+
+      <div>
+        <button type="submit">Anmelden</button>
+      </div>
+    </form>
+  </main>
+
+  <script>
+    
+  </script>
+</body>
+
+</html>
