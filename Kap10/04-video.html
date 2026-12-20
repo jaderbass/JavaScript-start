@@ -2,39 +2,53 @@
 <html lang="de">
 
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Video mit JavaScript steuern</title>
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <link rel="stylesheet" href="../css/kurs-navigation.css">
-  <link rel="stylesheet" href="css/simple-line-icons.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Video mit JavaScript steuern · JavaScript</title>
+  <link rel="icon" href="../favicon.svg">
   <link rel="stylesheet" href="../css/style.min.css">
-  <link rel="stylesheet" href="css/video.css">
+  <link rel="stylesheet" href="../css/kurs-praxis.css">
+  <script src="js/04-video.js" defer></script>
 </head>
 
 <body>
   <header class="site-header">
     <div class="wrapper">
+      <p>JavaScript · Kapitel 10</p>
       <h1>Video mit JavaScript steuern</h1>
     </div>
   </header>
+
   <main class="wrapper">
-    <video preload="metadata" playsinline id="video" controls>
-      <source src="video/mm.ogv" type="video/ogv">
-      <source src="video/mm.mp4" type="video/mp4">
-    </video>
-    <div id="playerControls">
-      <div>
-        aktuelle Zeit: <span id="played">0:00</span> / Dauer: <span id="toend">0:00</span><br>
-        <br>
-        <input type="range" id="rangeLine" value="0">
+    <p>Wähle eine lokale Mediendatei aus. Sie bleibt auf Deinem Gerät.</p>
+
+    <label for="datei">Videodatei</label>
+    <input id="datei" type="file" accept="video/*">
+
+    <p><button id="kursdatei">Kursdatei laden</button> <code>video/mm.mp4</code></p>
+
+    <video id="video" preload="metadata" controls playsinline></video>
+
+    <fieldset id="steuerung" disabled>
+      <legend>Eigene Steuerung</legend>
+
+      <div class="zeile">
+        <button id="play" class="primaer">Abspielen</button>
+        <button id="zurueck">−10 s</button>
+        <button id="weiter">+10 s</button>
+        <button id="anfang">Zum Anfang</button>
       </div>
-      <span id="play" class="icon-control-play"></span>
-      <span id="pause" class="icon-control-end"></span>
-      <span id="rewind" class="icon-control-rewind"></span>
-    </div>
-    <script src="js/video.js" defer></script>
+
+      <label for="position">Position · <span id="aktuell">00:00</span> / <span id="dauer">00:00</span></label>
+      <input id="position" type="range" min="0" max="0" value="0" step="0.1">
+
+      <label for="pegel">Lautstärke · <span id="prozent">100 %</span></label>
+      <input id="pegel" type="range" min="0" max="1" step="0.01" value="1">
+
+    </fieldset>
+    <p id="status" role="status">
+      Bitte zunächst eine Videodatei auswählen oder die Kursdatei laden.
+    </p>
   </main>
   <script src="../js/kurs-navigation.js"></script>
 </body>

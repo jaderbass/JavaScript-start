@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capturing und Bubbling · JavaScript</title>
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/style.min.css">
+  <link rel="stylesheet" href="../css/kurs-praxis.css">
+  <script src="js/11b-bubblen-2.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrapper">
+      <p>JavaScript · Kapitel 8</p>
+      <h1>Capturing und Bubbling</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <p>Klicke auf den Button und vergleiche Ziel und Reihenfolge der Listener.</p>
+    <div id="wrapper" class="tafel">
+      Äußerer Bereich
+      <div id="klickbereich" class="tafel">
+        Innerer Bereich
+        <p><button id="klickmich" type="button">Klick mich an!</button></p>
+      </div>
+    </div>
+    <button id="leeren" type="button">Protokoll leeren</button>
+    <pre id="antwort" aria-live="polite"></pre>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
+</body>
+
+</html>

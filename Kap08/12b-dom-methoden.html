@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DOM-Knoten bearbeiten · JavaScript</title>
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/style.min.css">
+  <link rel="stylesheet" href="../css/kurs-praxis.css">
+  <script src="js/12b-dom-methoden.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrapper">
+      <p>JavaScript · Kapitel 8</p>
+      <h1>DOM-Knoten bearbeiten</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <p>Vergleiche bei jeder Aktion die beiden Sammlungen. Was passiert beim Verschieben?</p>
+    <div class="zeile">
+      <button id="anlegen">Anhängen</button>
+      <button id="davor">Davor einfügen</button>
+      <button id="verschieben">Ersten ans Ende</button>
+      <button id="ersetzen">Ersten ersetzen</button>
+      <button id="entfernen">Ersten entfernen</button>
+    </div>
+    <ol id="liste"><li>Apfel</li><li>Birne</li></ol>
+    <pre id="anzahl" aria-live="polite"></pre>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
+</body>
+
+</html>

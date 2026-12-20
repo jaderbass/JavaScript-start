@@ -3,35 +3,29 @@
 
 <head>
   <meta charset="utf-8">
-  <title>Ausnahmen werfen</title>
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eigene Fehler auslösen · JavaScript</title>
+  <link rel="icon" href="../favicon.svg">
   <link rel="stylesheet" href="../css/style.min.css">
+  <link rel="stylesheet" href="../css/kurs-praxis.css">
+  <script src="js/04-throw.js" defer></script>
 </head>
 
 <body>
   <header class="site-header">
     <div class="wrapper">
-      <h1>Ausnahmen werfen</h1>
+      <p>JavaScript · Kapitel 8</p>
+      <h1>Eigene Fehler auslösen</h1>
     </div>
   </header>
   <main class="wrapper">
-    <p>
-      <script>
-        const zahl = parseFloat(prompt("Bitte eine Zahl > 0 eingeben"));
-        try {
-          if (isNaN(zahl)) {
-            throw "Keine gültige Zahl";
-          }
-          if (zahl <= 0) {
-            throw "Zahl kleiner als 0!";
-          }
-          document.write(zahl);
-        } catch (e) {
-          console.log(e);
-        }
-      </script>
-    </p>
+    <p>Gib eine Zahl größer als null ein. Probiere auch 0, ein leeres Feld und 123abc.</p>
+    <form class="feld">
+      <label for="wert">Zahl</label>
+      <input id="wert" value="12" inputmode="decimal">
+      <p><button type="submit">Prüfen</button></p>
+    </form>
+    <pre id="ausgabe" aria-live="polite">Die Zahl wird beim Absenden geprüft.</pre>
   </main>
   <script src="../js/kurs-navigation.js"></script>
 </body>

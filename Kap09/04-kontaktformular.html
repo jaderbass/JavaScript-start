@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontaktformular mit Fehlermeldungen am Feld · JavaScript</title>
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/style.min.css">
+  <link rel="stylesheet" href="../css/kurs-praxis.css">
+  <style>
+    #anmeldeform .zeile { align-items: flex-start; }
+    .fehler { display: block; overflow-wrap: anywhere; }
+  </style>
+  <script src="js/04-kontaktformular.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrapper">
+      <p>JavaScript · Kapitel 9</p>
+      <h1>Kontaktformular mit Fehlermeldungen am Feld</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <p>Verwende Testdaten. Die Prüfung läuft lokal. Nur der Vorname ist freiwillig.</p>
+    <form id="anmeldeform" class="feld">
+      <p>
+        <label for="nachname">Nachname</label>
+        <input type="text" id="nachname" name="nachname" required pattern=".*\S.*" maxlength="70"
+               aria-describedby="nachname-fehler">
+        <small id="nachname-fehler" class="fehler"></small>
+      </p>
+      <p>
+        <label for="vorname">Vorname (optional)</label>
+        <input type="text" id="vorname" name="vorname" maxlength="70"
+               aria-describedby="vorname-fehler">
+        <small id="vorname-fehler" class="fehler"></small>
+      </p>
+      <p>
+        <label for="telefon">Telefonnummer</label>
+        <input type="tel" id="telefon" name="telefon" required maxlength="20"
+               aria-describedby="telefon-fehler">
+        <small id="telefon-fehler" class="fehler"></small>
+      </p>
+      <p>
+        <label for="anschrift">Straße und Hausnummer</label>
+        <input type="text" id="anschrift" name="anschrift" required pattern=".*\S.*"
+               aria-describedby="anschrift-fehler">
+        <small id="anschrift-fehler" class="fehler"></small>
+      </p>
+      <div class="zeile">
+        <div>
+          <label for="plz">PLZ (5 Ziffern)</label>
+          <input type="text" id="plz" name="plz" required inputmode="numeric" pattern="[0-9]{5}" autocomplete="postal-code"
+                 aria-describedby="plz-fehler">
+          <small id="plz-fehler" class="fehler"></small>
+        </div>
+        <div>
+          <label for="ort">Ort</label>
+          <input type="text" id="ort" name="ort" required pattern=".*\S.*"
+                 aria-describedby="ort-fehler">
+          <small id="ort-fehler" class="fehler"></small>
+        </div>
+      </div>
+      <p>
+        <!-- 
+          Das Pattern liest sich von links nach rechts wie folgt:
+          • .+ – Mindestens ein beliebiges Zeichen vor dem @ (der Benutzername). Das + steht für „einmal oder öfter“, der Punkt . für „ein beliebiges Zeichen“ (außer Zeilenumbrüchen).
+          • @ – Genau ein wörtliches @-Zeichen.
+          • .+ – Mindestens ein beliebiges Zeichen nach dem @ (der Domainname).
+          • \. – Genau ein wörtlicher Punkt. Der Backslash \ „maskiert“ den Punkt, damit er nicht als Platzhalter für ein beliebiges Zeichen, sondern als echtes Satzzeichen gewertet wird.
+          • .+ – Mindestens ein beliebiges Zeichen nach dem Punkt (die Domain-Endung wie de oder com).
+        -->
+        <label for="mail">E-Mail-Adresse</label>
+        <input type="email" id="mail" name="mail" required
+               pattern=".+@.+\..+" aria-describedby="mail-fehler">
+        <small id="mail-fehler" class="fehler"></small>
+      </p>
+      <div class="zeile">
+        <button type="submit">Daten prüfen</button>
+        <button type="reset">Zurücksetzen</button>
+      </div>
+    </form>
+    <p id="status" role="status"></p>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
+</body>
+
+</html>

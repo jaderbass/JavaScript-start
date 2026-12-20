@@ -3,57 +3,52 @@
 
 <head>
   <meta charset="utf-8">
-  <title>Event: onclick</title>
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Volumen umrechnen · JavaScript</title>
+  <link rel="icon" href="../favicon.svg">
   <link rel="stylesheet" href="../css/style.min.css">
-  <script type="text/javascript" src="js/volumen_rechner.js" defer></script>
-  <style>
-    input,
-    label {
-      display: inline-block;
-      margin: 1rem 0;
-    }
-  </style>
+  <link rel="stylesheet" href="../css/kurs-praxis.css">
+  <script src="js/volumen_rechner.js" defer></script>
 </head>
 
 <body>
   <header class="site-header">
     <div class="wrapper">
-      <h1>Event: onclick</h1>
+      <p>JavaScript · Kapitel 9</p>
+      <h1>Volumen umrechnen</h1>
     </div>
   </header>
   <main class="wrapper">
-  <h2>Volumenmaße berechnen</h2>
-  <form id="Volumen">
-    <input name="eingabewert" size="6" maxlength="20">
-    <select name="einheit">
-      <option value="cmm">mm&sup3;</option>
-      <option value="ccm">cm&sup3;</option>
-      <option value="cdm">dm&sup3;</option>
-      <option value="cm">m&sup3;</option>
-      <option value="l" selected>l (Liter)</option>
-      <option value="hl">hl (Hektoliter)</option>
-    </select>
-    <hr>
-    <input name="cmm" readonly>
-    mm&sup3;
-    <br>
-    <input type="text" name="ccm" readonly>
-    cm&sup3;
-    <br>
-    <input type="text" name="cdm" readonly>
-    dm&sup3;
-    <br>
-    <input type="text" name="cm" readonly>
-    m&sup3;
-    <br>
-    <input type="text" name="liter" readonly>
-    l (Liter)
-    <br>
-    <input type="text" name="hektoliter" readonly>
-    hl (Hektoliter)
-  </form>
+    <p>Ändere den Wert oder die Einheit. Als Dezimaltrennzeichen funktioniert ein Komma oder ein Punkt.</p>
+    <div class="zeile">
+      <div>
+        <label for="wert">Volumen</label>
+        <input id="wert" value="1,5" inputmode="decimal" aria-describedby="hinweis">
+      </div>
+      <div>
+        <label for="einheit">Ausgangseinheit</label>
+        <select id="einheit">
+          <option value="mm3">mm³</option>
+          <option value="cm3">cm³</option>
+          <option value="dm3">dm³</option>
+          <option value="m3">m³</option>
+          <option value="l" selected>Liter</option>
+          <option value="hl">Hektoliter</option>
+        </select>
+      </div>
+    </div>
+    <p id="hinweis" class="fehler" aria-live="polite"></p>
+    <table>
+      <thead><tr><th>Einheit</th><th class="text-right">Ergebnis</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">mm³</th><td class="text-right"><output id="mm3"></output></td></tr>
+        <tr><th scope="row">cm³</th><td class="text-right"><output id="cm3"></output></td></tr>
+        <tr><th scope="row">dm³</th><td class="text-right"><output id="dm3"></output></td></tr>
+        <tr><th scope="row">m³</th><td class="text-right"><output id="m3"></output></td></tr>
+        <tr><th scope="row">Liter</th><td class="text-right"><output id="l"></output></td></tr>
+        <tr><th scope="row">Hektoliter</th><td class="text-right"><output id="hl"></output></td></tr>
+      </tbody>
+    </table>
   </main>
   <script src="../js/kurs-navigation.js"></script>
 </body>

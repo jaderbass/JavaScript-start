@@ -3,52 +3,31 @@
 
 <head>
   <meta charset="utf-8">
-  <title>Formulareigenschaften : Auswahlliste</title>
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mehrfachauswahl · JavaScript</title>
+  <link rel="icon" href="../favicon.svg">
   <link rel="stylesheet" href="../css/style.min.css">
-  <script>
-		window.onload = function () {
-			durchlauf();
-			document.getElementsByName("auswahl[]")[0].onchange = durchlauf;
-			document.getElementById("form1").action = "test.jaderbass.de/formtester.php";
-		};
-		function durchlauf() {
-			var ausgabe = "";
-			var liste = document.getElementsByName("auswahl[]")[0];
-
-			for (i = 0; i < liste.length; i++) {
-				ausgabe += 'index: ' 						+ liste.options[i].index + '<br>';
-				ausgabe += 'defaultSelected: ' 	+ liste.options[i].defaultSelected + '<br>';
-				ausgabe += 'selected: ' 				+ liste.options[i].selected + '<br>';
-				ausgabe += 'text: ' 						+ liste.options[i].text + '<br>';
-				ausgabe += 'value: ' 						+ liste.options[i].value + '<br>' + '<hr>';
-			}
-
-			document.getElementById("ausgabe").innerHTML = ausgabe;
-		}
-	</script>
-
+  <link rel="stylesheet" href="../css/kurs-praxis.css">
+  <script src="js/02-auswahlliste.js" defer></script>
 </head>
 
 <body>
   <header class="site-header">
     <div class="wrapper">
-      <h1>Formulareigenschaften : Auswahlliste</h1>
+      <p>JavaScript · Kapitel 9</p>
+      <h1>Mehrfachauswahl</h1>
     </div>
   </header>
   <main class="wrapper">
-  <h2>Anzeige der Eigenschaften der ausgewählten Elemente</h2>
-  <form id="form1">
-    <select name="auswahl[]" size="4" multiple>
+    <p>Wähle mehrere Tiere aus. Unter Windows hältst Du dazu die Strg-Taste gedrückt.</p>
+    <label for="tiere">Tiere</label>
+    <select id="tiere" multiple size="4">
       <option value="Hahn">Der laute Hahn</option>
       <option value="Katze" selected>Die sanfte Katze</option>
       <option value="Hund">Der treue Hund</option>
       <option>Der schlaue Esel</option>
     </select>
-    <hr />
-  </form>
-  <div id="ausgabe"></div>
+    <pre id="ausgabe" aria-live="polite"></pre>
   </main>
   <script src="../js/kurs-navigation.js"></script>
 </body>

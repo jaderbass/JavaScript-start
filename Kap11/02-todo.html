@@ -2,33 +2,39 @@
 <html lang="de">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ToDo - List</title>
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meine Aufgaben · JavaScript</title>
+  <link rel="icon" href="../favicon.svg">
   <link rel="stylesheet" href="../css/style.min.css">
-  <link rel="stylesheet" href="css/localstorage-style.css">
+  <link rel="stylesheet" href="../css/kurs-praxis.css">
+  <script src="js/02-todo.js" defer></script>
 </head>
 
 <body>
   <header class="site-header">
     <div class="wrapper">
-      <h1>ToDo - List</h1>
+      <p>JavaScript · Kapitel 11</p>
+      <h1>Meine Aufgaben</h1>
     </div>
   </header>
   <main class="wrapper">
-    <div class="wrapper">
-      <div id="box">
-        <h2>Meine Aufgaben</h2>
-        <ol id="todoList" contenteditable="false">
-          <li></li>
-        </ol>
+    <p>Ergänze Aufgaben, hake sie ab und lade die Seite neu.</p>
+    
+    <form class="zeile">
+      <div>
+        <label for="aufgabe">Neue Aufgabe</label>
+        <input id="aufgabe" required maxlength="120" autocomplete="off">
       </div>
-      <button id="edit">Bearbeiten</button>
-      <button id="clear">Leeren</button>
-    </div>
-    <script src="js/todo.js"></script>
+
+      <button type="submit">Hinzufügen</button>
+    </form>
+
+    <ul id="aufgaben"></ul>
+
+    <p id="status" role="status"></p>
+    
+    <button id="leeren">Liste leeren</button>
   </main>
   <script src="../js/kurs-navigation.js"></script>
 </body>

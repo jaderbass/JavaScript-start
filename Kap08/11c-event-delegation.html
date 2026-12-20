@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ein Listener für die ganze Liste · JavaScript</title>
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/style.min.css">
+  <link rel="stylesheet" href="../css/kurs-praxis.css">
+  <script src="js/11c-event-delegation.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrapper">
+      <p>JavaScript · Kapitel 8</p>
+      <h1>Ein Listener für die ganze Liste</h1>
+    </div>
+  </header>
+  <main class="wrapper">
+    <p>Füge einen Artikel hinzu und entferne ihn wieder. Probiere auch das Kreuz im Button.</p>
+    <form class="zeile">
+      <div><label for="name">Produktname</label>
+        <input id="name" required maxlength="60" value="USB-Hub">
+      </div>
+      <button type="submit">Hinzufügen</button>
+    </form>
+    <ul id="produkte"></ul>
+    <pre id="protokoll" role="status">Die Liste hat einen gemeinsamen Klick-Listener.</pre>
+  </main>
+  <script src="../js/kurs-navigation.js"></script>
+</body>
+
+</html>

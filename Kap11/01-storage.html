@@ -3,26 +3,40 @@
 
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Storage</title>
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ein Wert in zwei Speichern · JavaScript</title>
+  <link rel="icon" href="../favicon.svg">
   <link rel="stylesheet" href="../css/style.min.css">
-  <script type="text/javascript" src="js/storage.js"></script>
+  <link rel="stylesheet" href="../css/kurs-praxis.css">
+  <script src="js/01-storage.js" defer></script>
 </head>
 
 <body>
   <header class="site-header">
     <div class="wrapper">
-      <h1>Storage</h1>
+      <p>JavaScript · Kapitel 11</p>
+      <h1>Ein Wert in zwei Speichern</h1>
     </div>
   </header>
   <main class="wrapper">
-    <h2>Local Data Storage mit HTML5</h2>
-    <button id="b1">Speichere Zufallswert</button>
-    <button id="b2">Lese lokalen Speicher aus</button>
-    <button id="b3">Lösche lokalen Speicher</button>
-    <div id="ausgabe"></div>
+
+    <p>Speichere einen Testwert und lade die Seite neu. Vergleiche anschließend einen unabhängig geöffneten Tab.</p>
+
+    <form class="feld">
+      
+      <label for="wert">Testwert</label>
+      <input id="wert" value="JavaScript" required>
+
+      <div class="zeile">
+        <button type="submit">In beiden speichern</button>
+        <button id="lesen" type="button">Neu auslesen</button>
+        <button id="loeschen" type="button">Testwert löschen</button>
+      </div>
+
+    </form>
+
+    <pre id="ausgabe" aria-live="polite"></pre>
+
   </main>
   <script src="../js/kurs-navigation.js"></script>
 </body>

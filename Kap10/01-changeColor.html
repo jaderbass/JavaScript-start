@@ -3,44 +3,33 @@
 
 <head>
   <meta charset="utf-8">
-  <title>DHTML</title>
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <link rel="stylesheet" href="../css/kurs-navigation.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hintergrundfarbe ändern · JavaScript</title>
+  <link rel="icon" href="../favicon.svg">
   <link rel="stylesheet" href="../css/style.min.css">
-  <link rel="stylesheet" href="css/changeColor.css">
-
-  <script src="js/changeColor.js" defer></script>
+  <link rel="stylesheet" href="../css/kurs-praxis.css">
+  <script src="js/01-changeColor.js" defer></script>
 </head>
 
 <body>
   <header class="site-header">
     <div class="wrapper">
-      <h1>DHTML</h1>
+      <p>JavaScript · Kapitel 10</p>
+      <h1>Hintergrundfarbe ändern</h1>
     </div>
   </header>
   <main class="wrapper">
-  <h2>Hintergrundfarbe ändern</h2>
-  <p>
-    Fortune plango vulnera stilantibus ocellis. Mihi ad enarrandum hoc argumentum comit, si ad ausculandum vostra erit
-    benignitas. Qui autem auscultare nolet, exsurgat foras, ut sit, ubi sedeat ile qui auscultare vult. Nunc qua ad
-    enarrandum hoc argumentums comit, si ad auscultandum vostra erit benignitas.
-  </p>
-  <p>
-    Fortune plango vulnera stilantibus ocellis. Mihi ad enarrandum hoc argumentum comit, si ad ausculandum vostra erit
-    benignitas. Qui autem auscultare nolet, exsurgat foras, ut sit, ubi sedeat ile qui auscultare vult. Nunc qua ad
-    enarrandum hoc argumentums comit, si ad auscultandum vostra erit benignitas.
-  </p>
-  <p>
-    Fortune plango vulnera stilantibus ocellis. Mihi ad enarrandum hoc argumentum comit, si ad ausculandum vostra erit
-    benignitas. Qui autem auscultare nolet, exsurgat foras, ut sit, ubi sedeat ile qui auscultare vult. Nunc qua ad
-    enarrandum hoc argumentums comit, si ad auscultandum vostra erit benignitas.
-  </p>
-  <ul id="farbliste">
-    <li id="farbe1"></li>
-    <li id="farbe2"></li>
-    <li id="farbe3"></li>
-    <li id="farbe4"></li>
-  </ul>
+    <p>Wähle eine Farbe mit der Maus oder über Tab und Enter.</p>
+    <ul id="farbliste" class="zeile">
+      <li><button id="farbe1">Lavendel</button></li>
+      <li><button id="farbe2">Sand</button></li>
+      <li><button id="farbe3">Hellblau</button></li>
+      <li><button id="farbe4">Zurücksetzen</button></li>
+    </ul>
+    <div id="abschnitte">
+      <p>Eine Eigenschaft eines Objekts lässt sich über einen variablen Schlüssel auslesen.</p>
+      <p>Die ID der Schaltfläche bestimmt die Farbe für beide Absätze.</p>
+    </div>
   </main>
   <script src="../js/kurs-navigation.js"></script>
 </body>

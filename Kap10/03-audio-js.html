@@ -3,41 +3,50 @@
 
 <head>
   <meta charset="utf-8">
-  <title>HTML5 Audio Player</title>
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <link rel="stylesheet" href="../css/kurs-navigation.css">
-  <link rel="stylesheet" href="css/simple-line-icons.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audio mit JavaScript steuern · JavaScript</title>
+  <link rel="icon" href="../favicon.svg">
   <link rel="stylesheet" href="../css/style.min.css">
-  <script src="js/audio.js" defer></script>
+  <link rel="stylesheet" href="../css/kurs-praxis.css">
+  <script src="js/03-audio.js" defer></script>
 </head>
 
 <body>
   <header class="site-header">
     <div class="wrapper">
-      <h1>HTML5 Audio Player</h1>
+      <p>JavaScript · Kapitel 10</p>
+      <h1>Audio mit JavaScript steuern</h1>
     </div>
   </header>
   <main class="wrapper">
-  <div id="ausgabe"></div>
-  <audio id="myAudio">
-    <source src="audio/song.ogg" type="audio/ogg">
-    <source src="audio/song.mp3" type="audio/mpeg">
-    HTML5 audio wird nicht unterstützt
-  </audio>
-  <button id="play" class="icon-control-play"></button>
-  <button class="icon-control-rewind">
-    <small><code>-30Sek</code></small>
-  </button>
-  <button class="icon-control-rewind">
-    <small><code>-10Sek</code></small>
-  </button>
-  <button class="icon-control-forward">
-    <small><code>+10Sek</code></small>
-  </button>
-  <button class="icon-control-forward">
-    <small><code>+30Sek</code></small>
-  </button>
-  <button class="icon-control-start"></button>
+    <p>Wähle eine lokale Mediendatei aus. Sie bleibt auf Deinem Gerät.</p>
+
+    <label for="datei">Audiodatei</label>
+    <input id="datei" type="file" accept="audio/*">
+
+    <p><button id="kursdatei">Kursdatei laden</button> <code>audio/song.mp3</code></p>
+
+    <audio id="myAudio" preload="metadata" controls></audio>
+
+    <fieldset id="steuerung" disabled>
+      <legend>Eigene Steuerung</legend>
+      <div class="zeile">
+        <button id="play" class="primaer">Abspielen</button>
+        <button id="zurueck">−10 s</button>
+        <button id="weiter">+10 s</button>
+        <button id="anfang">Zum Anfang</button>
+      </div>
+
+      <label for="position">Position · <span id="aktuell">00:00</span> / <span id="dauer">00:00</span></label>
+      <input id="position" type="range" min="0" max="0" value="0" step="0.1">
+
+      <label for="pegel">Lautstärke · <span id="prozent">100 %</span></label>
+      <input id="pegel" type="range" min="0" max="1" step="0.01" value="1">
+    </fieldset>
+
+    <p id="status" role="status">
+      Bitte zunächst eine Audiodatei auswählen oder die Kursdatei laden.
+    </p>
   </main>
   <script src="../js/kurs-navigation.js"></script>
 </body>

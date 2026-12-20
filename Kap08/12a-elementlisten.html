@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Statische und dynamische Elementlisten · JavaScript</title>
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/style.min.css">
+  <link rel="stylesheet" href="../css/kurs-praxis.css">
+  <script src="js/12a-elementlisten.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrapper">
+      <p>JavaScript · Kapitel 8</p>
+      <h1>Statische und dynamische Elementlisten</h1>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <p>Sage vor jedem Klick voraus, welche Werte sich in der Tabelle ändern.</p>
+
+    <ol id="liste" class="tafel">
+      <li>Apfel</li>
+      <li>Birne</li>
+      <li>Banane</li>
+    </ol>
+
+    <div class="zeile">
+      <button type="button" id="anhaengen">1. Orange anhängen</button>
+      <button type="button" id="umbenennen" disabled>2. Apfel in Kirsche umbenennen</button>
+    </div>
+
+    <table>
+      <caption>Beide Abfragen stammen vom Seitenstart.</caption>
+      <thead>
+        <tr>
+          <th scope="col">Abfrage</th>
+          <th scope="col">Anzahl</th>
+          <th scope="col">Erster Eintrag</th>
+        </tr>
+      </thead>
+      <tbody aria-live="polite">
+        <tr>
+          <th scope="row"><code>getElementsByTagName("li")</code></th>
+          <td id="anzahl-live"></td>
+          <td id="text-live"></td>
+        </tr>
+        <tr>
+          <th scope="row"><code>querySelectorAll("li")</code></th>
+          <td id="anzahl-start"></td>
+          <td id="text-start"></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Was bleibt bei der statischen NodeList unverändert? Erkläre das Ergebnis beider Klicks.</p>
+    <p>Lade die Seite neu, um den Versuch zu wiederholen.</p>
+  </main>
+
+  <script src="../js/kurs-navigation.js"></script>
+</body>
+
+</html>
